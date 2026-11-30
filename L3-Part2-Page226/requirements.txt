@@ -1,0 +1,8 @@
+ms-swift==3.12.6
+transformers==4.57.6
+trl==0.24.0
+peft==0.18.0
+numpy<2
+scipy
+modelscope<2
+msgspec==0.19.0

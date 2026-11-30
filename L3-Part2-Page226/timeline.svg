@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 204" width="1080" height="204" role="img" aria-labelledby="title desc">
+  <title id="title">大语言模型后训练演进，2022 至 2026</title>
+  <desc id="desc">从人类示范和偏好，发展到规则验算以及多步任务反馈。各阶段不是互相替代，示范和偏好仍可与规则奖励并用。</desc>
+  <rect x="1" y="1" width="1078" height="202" rx="8" fill="#f5f8fa" stroke="#ccd8dd"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#172f3d">
+    <path d="M108 76H972" stroke="#306c72" stroke-width="3"/>
+    <g fill="#306c72">
+      <circle cx="108" cy="76" r="6"/><circle cx="324" cy="76" r="6"/><circle cx="540" cy="76" r="6"/><circle cx="756" cy="76" r="6"/><circle cx="972" cy="76" r="6"/>
+    </g>
+    <g font-weight="bold" font-size="25">
+      <text x="108" y="51">2022</text><text x="324" y="51">2023</text><text x="540" y="51">2024</text><text x="756" y="51">2025</text><text x="972" y="51">2026</text>
+    </g>
+    <g font-weight="bold" font-size="20">
+      <text x="108" y="112">InstructGPT</text><text x="324" y="112">DPO</text><text x="540" y="112">DeepSeek-V3</text><text x="756" y="112">R1 / V3.2 / Qwen3</text><text x="972" y="112">K2.5 / GLM-5 / V4</text>
+    </g>
+    <g font-size="18" fill="#435965">
+      <text x="108" y="144">人工示范与偏好</text><text x="324" y="144">偏好对直接优化</text><text x="540" y="144">混合信号与 GRPO</text><text x="756" y="144">验算、推理与环境</text><text x="972" y="144">多步反馈与能力整合</text>
+      <text x="540" y="180" font-size="16">时间轴按公开报告首发年标注；示范、偏好、规则和环境反馈可以并用。</text>
+    </g>
+  </g>
+</svg>

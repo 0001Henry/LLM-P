@@ -1,0 +1,187 @@
+{
+  "eval": {
+    "original": {
+      "n": 256,
+      "parsed": 32,
+      "correct": 18,
+      "accuracy": 0.0703125,
+      "accuracy_among_parsed": 0.5625,
+      "hit_limit": 110,
+      "total_output_tokens": 55304,
+      "mean_output_tokens": 216.03125,
+      "seconds": 65.73635184764862,
+      "peak_allocated_gib": 3.305967330932617,
+      "max_new_tokens": 256,
+      "batch": 24
+    },
+    "warm": {
+      "n": 256,
+      "parsed": 253,
+      "correct": 135,
+      "accuracy": 0.52734375,
+      "accuracy_among_parsed": 0.5335968379446641,
+      "hit_limit": 2,
+      "total_output_tokens": 20971,
+      "mean_output_tokens": 81.91796875,
+      "seconds": 44.22697252780199,
+      "peak_allocated_gib": 3.3055477142333984,
+      "max_new_tokens": 256,
+      "batch": 24
+    },
+    "sft": {
+      "n": 256,
+      "parsed": 255,
+      "correct": 143,
+      "accuracy": 0.55859375,
+      "accuracy_among_parsed": 0.5607843137254902,
+      "hit_limit": 1,
+      "total_output_tokens": 20962,
+      "mean_output_tokens": 81.8828125,
+      "seconds": 83.94708642177284,
+      "peak_allocated_gib": 3.5897350311279297,
+      "max_new_tokens": 256,
+      "batch": 24
+    },
+    "grpo": {
+      "n": 256,
+      "parsed": 254,
+      "correct": 129,
+      "accuracy": 0.50390625,
+      "accuracy_among_parsed": 0.5078740157480315,
+      "hit_limit": 1,
+      "total_output_tokens": 20910,
+      "mean_output_tokens": 81.6796875,
+      "seconds": 82.40842363145202,
+      "peak_allocated_gib": 3.5897350311279297,
+      "max_new_tokens": 256,
+      "batch": 24
+    }
+  },
+  "timing": {
+    "warm": {
+      "wall_seconds": 44.85076251346618,
+      "exit_code": 0,
+      "max_host_rss_kib": 3847336
+    },
+    "sft": {
+      "wall_seconds": 37.64533431362361,
+      "exit_code": 0,
+      "max_host_rss_kib": 3890868
+    },
+    "grpo": {
+      "wall_seconds": 448.8208099529147,
+      "exit_code": 0,
+      "max_host_rss_kib": 3893196
+    }
+  },
+  "training": {
+    "warm": {
+      "steps": 48,
+      "first_loss": 0.60869187,
+      "last_loss": 0.32322985,
+      "train_loss": 0.47079867,
+      "peak_reserved_gib": 31.39,
+      "first8_loss": 0.48332433,
+      "last8_loss": 0.44911133125,
+      "max_grad_norm": 0.84768289,
+      "nonzero_grad_steps": 48
+    },
+    "sft": {
+      "steps": 64,
+      "first_loss": 0.64672565,
+      "last_loss": 0.3489956,
+      "train_loss": 0.44173964,
+      "peak_reserved_gib": 8.57,
+      "first8_loss": 0.54881250625,
+      "last8_loss": 0.34216643375,
+      "max_grad_norm": 1.81892908,
+      "nonzero_grad_steps": 64
+    },
+    "grpo": {
+      "steps": 64,
+      "first_loss": 0.0,
+      "last_loss": 0.00029659,
+      "train_loss": -1.055e-05,
+      "peak_reserved_gib": 36.52,
+      "first8_loss": -0.000682495,
+      "last8_loss": 0.00021913875,
+      "max_grad_norm": 1.02479601,
+      "nonzero_grad_steps": 39,
+      "rollout_tokens": 87.642578125,
+      "rollout_clipped": 0.02734375
+    }
+  },
+  "paired": {
+    "both_correct": 121,
+    "only_sft": 22,
+    "only_grpo": 8,
+    "both_wrong": 105,
+    "delta": -0.0546875,
+    "both_parsed": 254,
+    "only_sft_both_parsed": 21,
+    "only_grpo_both_parsed": 8,
+    "paired_bootstrap_95": [
+      -0.09765625,
+      -0.015625
+    ]
+  },
+  "warm_to_grpo": {
+    "both_correct": 123,
+    "only_warm": 12,
+    "only_grpo": 6,
+    "both_wrong": 115,
+    "delta": -0.0234375,
+    "both_parsed": 253,
+    "only_warm_both_parsed": 12,
+    "only_grpo_both_parsed": 6,
+    "paired_bootstrap_95": [
+      -0.05859375,
+      0.0078125
+    ]
+  },
+  "trace": {
+    "groups": 128,
+    "completions": 512,
+    "mixed_groups": 52,
+    "group_correct_counts": {
+      "0.0": 23,
+      "1.0": 14,
+      "2.0": 22,
+      "3.0": 16,
+      "4.0": 53
+    },
+    "mean_reward": 0.62109375,
+    "maximum_advantage_error": 9.439487858031725e-09,
+    "mixed_example": {
+      "step": "1",
+      "prompt": "<|im_start|>system\nSolve the math problem. Show your calculation, then end with #### followed by the final number on its own line.<|im_end|>\n<|im_start|>user\nThe tripodasaurus has three legs. In a flock of tripodasauruses, there is a total of 20 heads and legs. How many tripodasauruses are in the flock?<|im_end|>\n<|im_start|>assistant\n",
+      "solution": "5",
+      "samples": [
+        {
+          "completion": "The tripodasaurus has 1 head and 3 legs.\nThe total number of heads and legs is 20.\nThe total number of legs is 3*tripodasauruses = 3*20/3 = 20\nThe number of tripodasauruses is 20/3 = 6\n#### 6<|im_end|>",
+          "reward": 0.0,
+          "logged_advantage": -0.4999000132083893,
+          "computed_advantage": -0.4999000199960008
+        },
+        {
+          "completion": "We know that each tripodasaurus has one head and two legs, so each tripodasaurus has a total of 1 + 2 = 3 heads and legs.\nIf there are 20 heads and legs in the flock, we can find the number of tripodasauruses by dividing 20 by 3, so 20/3 = 6... remainder 2.\nSince the number of tripodasauruses can't be fraction, we know that 6 tripodasauruses are in the flock.\n#### 6<|im_end|>",
+          "reward": 0.0,
+          "logged_advantage": -0.4999000132083893,
+          "computed_advantage": -0.4999000199960008
+        },
+        {
+          "completion": "If there is a total of 20 heads and legs in the flock, the number of tripodasauruses is 20/3 = 6.67. Since you can't have a fraction of an animal, there must be 7 tripodasauruses in the flock.\n#### 7<|im_end|>",
+          "reward": 0.0,
+          "logged_advantage": -0.4999000132083893,
+          "computed_advantage": -0.4999000199960008
+        },
+        {
+          "completion": "Each animal has one head and three legs, so each animal has 1 + 3 = 4 heads and legs.\nSince there are 20 heads and legs, there are 20 / 4 = 5 tripodasauruses in the flock.\n#### 5<|im_end|>",
+          "reward": 1.0,
+          "logged_advantage": 1.4997000694274902,
+          "computed_advantage": 1.4997000599880024
+        }
+      ]
+    }
+  }
+}
