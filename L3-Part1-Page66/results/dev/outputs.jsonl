@@ -1,0 +1,18 @@
+{"id": "D01", "split": "dev", "variant": "direct", "input_tokens": 120, "output_tokens": 40, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则“只有同时持有效借用卡和纸质预约单，才能领设备”，由于林没有纸质预约单，因此不符合条件，不能领设备。"}
+{"id": "D02", "split": "dev", "variant": "direct", "input_tokens": 115, "output_tokens": 4, "hit_limit": false, "output": "结论：允许"}
+{"id": "D03", "split": "dev", "variant": "direct", "input_tokens": 129, "output_tokens": 47, "hit_limit": false, "output": "结论：不允许\n\n说明：根据提供的规则，“员工邀请的访客可进入”，而“范”是员工，所以“范”可以进入；但是“今夜消防检修”，因此“范”不能进入。"}
+{"id": "D04", "split": "dev", "variant": "direct", "input_tokens": 129, "output_tokens": 35, "hit_limit": false, "output": "结论：允许\n\n说明：根据提供的规则，“员工邀请的访客可进入”，而题目中提到“贺获员工邀请”，因此贺可以获得进入的机会。"}
+{"id": "D05", "split": "dev", "variant": "direct", "input_tokens": 117, "output_tokens": 55, "hit_limit": false, "output": "结论：允许\n\n解析：根据提供的规则“访客只能在房间空闲时使用”，且“空闲时即可预约”。由于系统没有发布今早的占用信息，因此目前房间是空闲的，符合规则要求，所以可以使用。"}
+{"id": "D06", "split": "dev", "variant": "direct", "input_tokens": 126, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "D01", "split": "dev", "variant": "decompose", "input_tokens": 161, "output_tokens": 65, "hit_limit": false, "output": "要求满足的条件：\n1. 有效借用卡；\n2. 纸质预约单。\n\n拒绝的情形：\n1. 没有有效借用卡；\n2. 没有纸质预约单。\n\n林有有效借用卡，但没有纸质预约单，因此不能领设备。\n\n结论：不允许"}
+{"id": "D02", "split": "dev", "variant": "decompose", "input_tokens": 156, "output_tokens": 105, "hit_limit": false, "output": "要求满足的条件：\n1. 有效借用卡；\n2. 纸质预约单；\n3. 韩必须持有这两份凭证。\n\n拒绝的情形：\n- 如果韩没有有效的借用卡，则不能领设备；\n- 如果韩没有纸质预约单，则不能领设备；\n- 如果韩没有持有有效的借用卡和纸质预约单，则不能领设备。\n\n未知条件：\n- 韩是否持有有效的借用卡；\n- 韩是否持有纸质预约单。\n\n结论：信息不足。"}
+{"id": "D03", "split": "dev", "variant": "decompose", "input_tokens": 170, "output_tokens": 80, "hit_limit": false, "output": "要求满足的条件：\n1. 夜间原则上不接待访客；\n2. 员工邀请的访客可进入；\n3. 遇到消防检修，邀请不再有效。\n\n拒绝的情形：\n1. 消防检修。\n\n未知条件：\n1. 范获员工邀请；\n2. 今天是晚上。\n\n例外：\n无\n\n结论：信息不足"}
+{"id": "D04", "split": "dev", "variant": "decompose", "input_tokens": 170, "output_tokens": 110, "hit_limit": false, "output": "要求满足的条件：\n1. 夜间原则上不接待访客；\n2. 员工邀请的访客可进入；\n3. 遇到消防检修，邀请不再有效。\n\n拒绝的情形：\n1. 今天是晚上（假设时间是晚上）；\n2. 消防检修。\n\n未知条件：\n1. 是否有消防检修；\n2. 贺是否是员工。\n\n例外情况：\n1. 如果今天不是晚上，那么无论是否有消防检修，贺都可以进。\n\n结论：信息不足。"}
+{"id": "D05", "split": "dev", "variant": "decompose", "input_tokens": 158, "output_tokens": 82, "hit_limit": false, "output": "结论：信息不足\n\n理由：\n1. 规则中提到“访客只能在房间空闲时使用”，但未明确定义“空闲”如何界定。\n2. 系统没有发布今早占用信息，意味着目前房间可能有客人入住，因此不能确定是否空闲。\n3. 由于以上两点，我们无法直接判断现在是否可以使用录音间。"}
+{"id": "D06", "split": "dev", "variant": "decompose", "input_tokens": 167, "output_tokens": 68, "hit_limit": false, "output": "结论：信息不足\n\n理由：\n1. 材料中提到“要领耗材，必须先签收器材”；\n2. 唐已经签收器材；\n3. 材料中未提及管理员是否批准；\n4. 由于缺少管理员是否批准的信息，无法确定唐能否领耗材。"}
+{"id": "D01", "split": "dev", "variant": "length_control", "input_tokens": 163, "output_tokens": 22, "hit_limit": false, "output": "材料记录：只有同时持有效借用卡和纸质预约单，才能领设备。\n结论：不允许"}
+{"id": "D02", "split": "dev", "variant": "length_control", "input_tokens": 158, "output_tokens": 10, "hit_limit": false, "output": "材料记录：设备室\n\n结论：允许"}
+{"id": "D03", "split": "dev", "variant": "length_control", "input_tokens": 172, "output_tokens": 43, "hit_limit": false, "output": "材料记录: 夜间原则上不接待访客。员工邀请的访客可进入，但遇消防检修，邀请不再有效。范获员工邀请，今夜消防检修。\n\n结论：不允许"}
+{"id": "D04", "split": "dev", "variant": "length_control", "input_tokens": 172, "output_tokens": 10, "hit_limit": false, "output": "材料记录：夜间阅览\n\n结论：允许"}
+{"id": "D05", "split": "dev", "variant": "length_control", "input_tokens": 160, "output_tokens": 10, "hit_limit": false, "output": "材料记录：录音间\n\n结论：允许"}
+{"id": "D06", "split": "dev", "variant": "length_control", "input_tokens": 169, "output_tokens": 29, "hit_limit": false, "output": "材料记录：复印室要领耗材，必须先签收器材；签收之后仍需管理员批准。\n\n结论：信息不足"}

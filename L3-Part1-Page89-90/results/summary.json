@@ -1,0 +1,70 @@
+{
+  "direct": {
+    "n": 6,
+    "generation_seconds": 2.14,
+    "input_tokens": 405,
+    "output_tokens": 334,
+    "hit_limit": 0,
+    "points": 11,
+    "format_pass": 5,
+    "fixed": [],
+    "broken": [],
+    "per_poem": {
+      "T01": 3,
+      "T02": 3,
+      "T03": 1,
+      "T04": 1,
+      "T05": 2,
+      "T06": 1
+    }
+  },
+  "criteria": {
+    "n": 6,
+    "generation_seconds": 1.765,
+    "input_tokens": 711,
+    "output_tokens": 326,
+    "hit_limit": 0,
+    "points": 8,
+    "format_pass": 3,
+    "fixed": [
+      "T04:4"
+    ],
+    "broken": [
+      "T01:1",
+      "T01:2",
+      "T03:1",
+      "T05:3"
+    ],
+    "per_poem": {
+      "T01": 1,
+      "T02": 3,
+      "T03": 0,
+      "T04": 2,
+      "T05": 1,
+      "T06": 1
+    }
+  },
+  "examples": {
+    "n": 6,
+    "generation_seconds": 1.996,
+    "input_tokens": 981,
+    "output_tokens": 368,
+    "hit_limit": 0,
+    "points": 14,
+    "format_pass": 1,
+    "fixed": [
+      "T01:4",
+      "T03:2",
+      "T04:2"
+    ],
+    "broken": [],
+    "per_poem": {
+      "T01": 4,
+      "T02": 3,
+      "T03": 2,
+      "T04": 2,
+      "T05": 2,
+      "T06": 1
+    }
+  }
+}

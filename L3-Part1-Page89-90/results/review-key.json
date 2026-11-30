@@ -1,0 +1,74 @@
+{
+  "R01": [
+    "T01",
+    "examples"
+  ],
+  "R02": [
+    "T05",
+    "examples"
+  ],
+  "R03": [
+    "T02",
+    "criteria"
+  ],
+  "R04": [
+    "T01",
+    "direct"
+  ],
+  "R05": [
+    "T06",
+    "criteria"
+  ],
+  "R06": [
+    "T05",
+    "criteria"
+  ],
+  "R07": [
+    "T04",
+    "criteria"
+  ],
+  "R08": [
+    "T04",
+    "examples"
+  ],
+  "R09": [
+    "T04",
+    "direct"
+  ],
+  "R10": [
+    "T03",
+    "examples"
+  ],
+  "R11": [
+    "T01",
+    "criteria"
+  ],
+  "R12": [
+    "T06",
+    "examples"
+  ],
+  "R13": [
+    "T02",
+    "direct"
+  ],
+  "R14": [
+    "T02",
+    "examples"
+  ],
+  "R15": [
+    "T06",
+    "direct"
+  ],
+  "R16": [
+    "T05",
+    "direct"
+  ],
+  "R17": [
+    "T03",
+    "criteria"
+  ],
+  "R18": [
+    "T03",
+    "direct"
+  ]
+}

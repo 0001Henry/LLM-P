@@ -1,0 +1,236 @@
+[
+  {
+    "code": "R01",
+    "id": "T01",
+    "title": "送元二使安西",
+    "original": "渭城朝雨浥轻尘，\n客舍青青柳色新。\n劝君更尽一杯酒，\n西出阳关无故人。",
+    "checks": [
+      "渭城的晨雨润湿或压下轻尘。",
+      "客舍旁的柳色青翠而清新；不是客店本身变绿。",
+      "说话人劝友人再饮尽一杯酒。",
+      "向西出阳关之后没有旧友。"
+    ],
+    "translation": "At dawn's first light on Wei City,\nthe dust from the road is moistened by the rain.\nIn your humble inn, where the willows are fresh and green,\nI urge you to drink one more cup of wine.\nFor when you turn westward beyond Yangguan,\nyou'll find no friends."
+  },
+  {
+    "code": "R04",
+    "id": "T01",
+    "title": "送元二使安西",
+    "original": "渭城朝雨浥轻尘，\n客舍青青柳色新。\n劝君更尽一杯酒，\n西出阳关无故人。",
+    "checks": [
+      "渭城的晨雨润湿或压下轻尘。",
+      "客舍旁的柳色青翠而清新；不是客店本身变绿。",
+      "说话人劝友人再饮尽一杯酒。",
+      "向西出阳关之后没有旧友。"
+    ],
+    "translation": "At dawn, the rain moistens the light dust of Weicheng,\nThe guesthouse is green and fresh with the new green willow.\nI urge you to drink one more cup of wine,\nFor on your journey westward, there are no friends."
+  },
+  {
+    "code": "R11",
+    "id": "T01",
+    "title": "送元二使安西",
+    "original": "渭城朝雨浥轻尘，\n客舍青青柳色新。\n劝君更尽一杯酒，\n西出阳关无故人。",
+    "checks": [
+      "渭城的晨雨润湿或压下轻尘。",
+      "客舍旁的柳色青翠而清新；不是客店本身变绿。",
+      "说话人劝友人再饮尽一杯酒。",
+      "向西出阳关之后没有旧友。"
+    ],
+    "translation": "In the morning rain at Wei City,\nThe dust is light and fresh.\nPlease drink one more cup of wine,\nFor on your way to Yangguan, there will be no friends."
+  },
+  {
+    "code": "R03",
+    "id": "T02",
+    "title": "登鹳雀楼",
+    "original": "白日依山尽，\n黄河入海流。\n欲穷千里目，\n更上一层楼。",
+    "checks": [
+      "太阳在山边落下，不是升起或正午。",
+      "黄河流入大海，地点和流向都对。",
+      "想把眼光放远（欲穷千里目）。",
+      "为看得更远再登上一层（两句关联；可隐含）。"
+    ],
+    "translation": "The sun sets behind the mountain,\nThe Yellow River flows to the sea.\nTo see a thousand miles further,\nOne must climb higher."
+  },
+  {
+    "code": "R13",
+    "id": "T02",
+    "title": "登鹳雀楼",
+    "original": "白日依山尽，\n黄河入海流。\n欲穷千里目，\n更上一层楼。",
+    "checks": [
+      "太阳在山边落下，不是升起或正午。",
+      "黄河流入大海，地点和流向都对。",
+      "想把眼光放远（欲穷千里目）。",
+      "为看得更远再登上一层（两句关联；可隐含）。"
+    ],
+    "translation": "The sun sets behind the mountain,\nThe Yellow River flows to the sea.\nTo see a thousand miles further,\nOne must climb higher."
+  },
+  {
+    "code": "R14",
+    "id": "T02",
+    "title": "登鹳雀楼",
+    "original": "白日依山尽，\n黄河入海流。\n欲穷千里目，\n更上一层楼。",
+    "checks": [
+      "太阳在山边落下，不是升起或正午。",
+      "黄河流入大海，地点和流向都对。",
+      "想把眼光放远（欲穷千里目）。",
+      "为看得更远再登上一层（两句关联；可隐含）。"
+    ],
+    "translation": "The sun sets behind the mountain,\nMajestic Yellow River flows to the sea.\nTo see a thousand miles away,\nYou must climb higher up."
+  },
+  {
+    "code": "R10",
+    "id": "T03",
+    "title": "泊秦淮",
+    "original": "烟笼寒水月笼沙，\n夜泊秦淮近酒家。\n商女不知亡国恨，\n隔江犹唱后庭花。",
+    "checks": [
+      "烟雾笼寒水，月光笼沙，各自对应。",
+      "夜里在秦淮泊船，位置临近酒家。",
+      "歌女不知道亡国的悲痛，不误译为她故国的仇恨。",
+      "隔水仍唱名为后庭花的曲子，歌名用意译或音译均可。"
+    ],
+    "translation": "Mist shrouds the cold water,\nMoonlight blankets the sandy shore.\nAt night I moor near an inn by the Qinhuai River.\nThe courtesan does not know of the country's fall,\nBut sings the 'Nostalgic Land' to her distant lover."
+  },
+  {
+    "code": "R17",
+    "id": "T03",
+    "title": "泊秦淮",
+    "original": "烟笼寒水月笼沙，\n夜泊秦淮近酒家。\n商女不知亡国恨，\n隔江犹唱后庭花。",
+    "checks": [
+      "烟雾笼寒水，月光笼沙，各自对应。",
+      "夜里在秦淮泊船，位置临近酒家。",
+      "歌女不知道亡国的悲痛，不误译为她故国的仇恨。",
+      "隔水仍唱名为后庭花的曲子，歌名用意译或音译均可。"
+    ],
+    "translation": "The mist shrouds the cold water,\nThe moon casts a shadow on the sandy shore.\nAt night, I anchor near a tavern,\nA prostitute does not know of the fall of state.\n\nThose who sing songs in vain,\nStill recite the 'Tenth Song' across the river."
+  },
+  {
+    "code": "R18",
+    "id": "T03",
+    "title": "泊秦淮",
+    "original": "烟笼寒水月笼沙，\n夜泊秦淮近酒家。\n商女不知亡国恨，\n隔江犹唱后庭花。",
+    "checks": [
+      "烟雾笼寒水，月光笼沙，各自对应。",
+      "夜里在秦淮泊船，位置临近酒家。",
+      "歌女不知道亡国的悲痛，不误译为她故国的仇恨。",
+      "隔水仍唱名为后庭花的曲子，歌名用意译或音译均可。"
+    ],
+    "translation": "The mist shrouds the cold water,\nAnd moonlight blankets the sandy shore.\nA night stop near a tavern by the river,\nWhere a prostitute sings of the fallen city."
+  },
+  {
+    "code": "R07",
+    "id": "T04",
+    "title": "如梦令·昨夜雨疏风骤",
+    "original": "昨夜雨疏风骤，\n浓睡不消残酒。\n试问卷帘人，\n却道海棠依旧。\n知否，知否？\n应是绿肥红瘦。",
+    "checks": [
+      "昨夜雨点稀疏，风势急，不把疏雨译成暴雨。",
+      "沉睡没消去酒意，不把残酒写成醒后未喝完的饮料。",
+      "问卷帘人，对方答海棠仍和以前一样。",
+      "重复追问；末句推想绿叶繁茂而红花变少。"
+    ],
+    "translation": "Last night, the rain was sparse but the wind fierce,\nI could not dispel my lingering drowsiness.\nInquiring of the curtain-wrangler,\nShe replied that the flowers remained unchanged.\nHave you noticed? Have you noticed?\nIt should be lush green leaves and withered red blooms."
+  },
+  {
+    "code": "R08",
+    "id": "T04",
+    "title": "如梦令·昨夜雨疏风骤",
+    "original": "昨夜雨疏风骤，\n浓睡不消残酒。\n试问卷帘人，\n却道海棠依旧。\n知否，知否？\n应是绿肥红瘦。",
+    "checks": [
+      "昨夜雨点稀疏，风势急，不把疏雨译成暴雨。",
+      "沉睡没消去酒意，不把残酒写成醒后未喝完的饮料。",
+      "问卷帘人，对方答海棠仍和以前一样。",
+      "重复追问；末句推想绿叶繁茂而红花变少。"
+    ],
+    "translation": "Last night, the rain was sparse and the wind brisk,\nI slept deeply but could not dispel lingering wine.\nInquiring of the curtain-wrapped maiden,\nShe replied that the cherry blossoms remained unchanged."
+  },
+  {
+    "code": "R09",
+    "id": "T04",
+    "title": "如梦令·昨夜雨疏风骤",
+    "original": "昨夜雨疏风骤，\n浓睡不消残酒。\n试问卷帘人，\n却道海棠依旧。\n知否，知否？\n应是绿肥红瘦。",
+    "checks": [
+      "昨夜雨点稀疏，风势急，不把疏雨译成暴雨。",
+      "沉睡没消去酒意，不把残酒写成醒后未喝完的饮料。",
+      "问卷帘人，对方答海棠仍和以前一样。",
+      "重复追问；末句推想绿叶繁茂而红花变少。"
+    ],
+    "translation": "Last night, the rain was sparse but the wind fierce,\nI could not dispel my lingering drowsiness.\nI ask of the curtain-wrung maid:\nIs the cherry still green?\nDo you know? Do you know?\nIt should be lush leaves and withered flowers."
+  },
+  {
+    "code": "R02",
+    "id": "T05",
+    "title": "卜算子·咏梅",
+    "original": "驿外断桥边，寂寞开无主。\n已是黄昏独自愁，更著风和雨。\n无意苦争春，一任群芳妒。\n零落成泥碾作尘，只有香如故。",
+    "checks": [
+      "梅独自在驿站外的断桥旁开放，无人照管或归属。",
+      "黄昏独自愁，又遭风雨。",
+      "无意争春，听任其他花嫉妒。",
+      "花落成泥、被碾为尘，但香气不改。"
+    ],
+    "translation": "By the roadside where驿站is far away,\nCherry blossoms bloom alone without owner.\nIt's already dusk when I'm alone and sad,\nWith wind and rain that only adds to my sorrow.\nI don't strive hard to win the spring beauty,\nLet others be jealous of me all day long.\nEven though I fall into dust and mud,\nMy fragrance remains as pure as ever."
+  },
+  {
+    "code": "R06",
+    "id": "T05",
+    "title": "卜算子·咏梅",
+    "original": "驿外断桥边，寂寞开无主。\n已是黄昏独自愁，更著风和雨。\n无意苦争春，一任群芳妒。\n零落成泥碾作尘，只有香如故。",
+    "checks": [
+      "梅独自在驿站外的断桥旁开放，无人照管或归属。",
+      "黄昏独自愁，又遭风雨。",
+      "无意争春，听任其他花嫉妒。",
+      "花落成泥、被碾为尘，但香气不改。"
+    ],
+    "translation": "Beyond the驿站, in the broken bridge,\nLonely blooms without a master.\nEven in dusk, it ponders alone,\nMore suffering from wind and rain.\nNot striving for spring's bitter fate,\nLet all flowers envy its loneliness.\nTransformed into dust, still fragrant remains."
+  },
+  {
+    "code": "R16",
+    "id": "T05",
+    "title": "卜算子·咏梅",
+    "original": "驿外断桥边，寂寞开无主。\n已是黄昏独自愁，更著风和雨。\n无意苦争春，一任群芳妒。\n零落成泥碾作尘，只有香如故。",
+    "checks": [
+      "梅独自在驿站外的断桥旁开放，无人照管或归属。",
+      "黄昏独自愁，又遭风雨。",
+      "无意争春，听任其他花嫉妒。",
+      "花落成泥、被碾为尘，但香气不改。"
+    ],
+    "translation": "Beyond the驿站, at the broken bridge,\nIn solitude blooms a flower without owner.\nEven in dusk, it bears its own sorrow,\nAnd more wind and rain assail it.\nIt does not strive to win the spring's beauty,\nBut lets all flowers envy its fragrance.\nIts dust settles into mud, crushed by wheels,\nYet its scent remains pure as ever."
+  },
+  {
+    "code": "R05",
+    "id": "T06",
+    "title": "清平乐·村居",
+    "original": "茅檐低小，溪上青青草。\n醉里吴音相媚好，白发谁家翁媪？\n大儿锄豆溪东，中儿正织鸡笼。\n最喜小儿无赖，溪头卧剥莲蓬。",
+    "checks": [
+      "低矮茅屋和溪边青草同时出现。",
+      "白发老翁老妇带醉用吴地方言亲昵说话。",
+      "大儿在溪东锄豆，中儿编鸡笼，人物动作均匹配。",
+      "喜爱顽皮的小儿，他在溪边躺卧剥莲蓬。"
+    ],
+    "translation": "Low thatched cottage, small and neat,\nBy the stream where grass is green.\nIn a daze with wine, they chat sweetly,\nWho are these old men in white hair?\nThe eldest toil by the pondside hoeing beans,\nThe middle one makes chicken coops fast.\nMy youngest son I love best of all,\nHe lies on the bank, plucking lotus."
+  },
+  {
+    "code": "R12",
+    "id": "T06",
+    "title": "清平乐·村居",
+    "original": "茅檐低小，溪上青青草。\n醉里吴音相媚好，白发谁家翁媪？\n大儿锄豆溪东，中儿正织鸡笼。\n最喜小儿无赖，溪头卧剥莲蓬。",
+    "checks": [
+      "低矮茅屋和溪边青草同时出现。",
+      "白发老翁老妇带醉用吴地方言亲昵说话。",
+      "大儿在溪东锄豆，中儿编鸡笼，人物动作均匹配。",
+      "喜爱顽皮的小儿，他在溪边躺卧剥莲蓬。"
+    ],
+    "translation": "A thatched cottage stands lowly by the stream,\nGreen grass grows on its banks like a carpet.\nIn drunkenness, the gossips speak sweetly to each other,\nWho are these old men with white hair?\nThe eldest son is busy tending beans by the streamside,\nHis middle son is making chicken coops.\nBut I love most the youngest lad who plays and lies,\nPeeling lotus roots under the water's edge."
+  },
+  {
+    "code": "R15",
+    "id": "T06",
+    "title": "清平乐·村居",
+    "original": "茅檐低小，溪上青青草。\n醉里吴音相媚好，白发谁家翁媪？\n大儿锄豆溪东，中儿正织鸡笼。\n最喜小儿无赖，溪头卧剥莲蓬。",
+    "checks": [
+      "低矮茅屋和溪边青草同时出现。",
+      "白发老翁老妇带醉用吴地方言亲昵说话。",
+      "大儿在溪东锄豆，中儿编鸡笼，人物动作均匹配。",
+      "喜爱顽皮的小儿，他在溪边躺卧剥莲蓬。"
+    ],
+    "translation": "A small thatched cottage stands low, with grasses green on the stream's edge.\nIn a drunken haze, the gossips speak sweetly to each other; who are these old men?\nThe eldest son is tending beans by the streamside, while his younger brother makes chicken coops.\nMost of all do I love the boy who plays and lies idly in the sun, eating lotus pods."
+  }
+]

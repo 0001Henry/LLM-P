@@ -1,0 +1,855 @@
+{
+  "dev": {
+    "direct": {
+      "n": 6,
+      "generation_seconds": 1.438,
+      "input_tokens": 736,
+      "output_tokens": 186,
+      "hit_limit": 0,
+      "correct": 2,
+      "by_level": {
+        "simple": 0,
+        "complex": 2
+      },
+      "format_errors": [
+        "D01",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "diagnostic_correct": 5,
+      "wrong": [
+        "D01",
+        "D03",
+        "D04",
+        "D05"
+      ],
+      "fixed": [],
+      "broken": [],
+      "items": {
+        "D01": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "D02": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D03": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "D04": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D05": {
+          "gold": "信息不足",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D06": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    },
+    "decompose": {
+      "n": 6,
+      "generation_seconds": 2.335,
+      "input_tokens": 982,
+      "output_tokens": 510,
+      "hit_limit": 0,
+      "correct": 1,
+      "by_level": {
+        "simple": 0,
+        "complex": 1
+      },
+      "format_errors": [
+        "D05",
+        "D06"
+      ],
+      "diagnostic_correct": 3,
+      "wrong": [
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "fixed": [
+        "D01"
+      ],
+      "broken": [
+        "D02",
+        "D06"
+      ],
+      "items": {
+        "D01": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "D02": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "D03": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "D04": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "D05": {
+          "gold": "信息不足",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "D06": {
+          "gold": "信息不足",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    },
+    "length_control": {
+      "n": 6,
+      "generation_seconds": 0.928,
+      "input_tokens": 994,
+      "output_tokens": 124,
+      "hit_limit": 0,
+      "correct": 5,
+      "by_level": {
+        "simple": 0,
+        "complex": 5
+      },
+      "format_errors": [],
+      "diagnostic_correct": 5,
+      "wrong": [
+        "D05"
+      ],
+      "fixed": [
+        "D01",
+        "D03",
+        "D04"
+      ],
+      "broken": [],
+      "items": {
+        "D01": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "D02": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D03": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "D04": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D05": {
+          "gold": "信息不足",
+          "predicted": "允许",
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "D06": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    }
+  },
+  "test": {
+    "direct": {
+      "n": 24,
+      "generation_seconds": 4.885,
+      "input_tokens": 2990,
+      "output_tokens": 599,
+      "hit_limit": 0,
+      "correct": 9,
+      "by_level": {
+        "simple": 3,
+        "complex": 6
+      },
+      "format_errors": [
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T10",
+        "T13",
+        "T14",
+        "T19",
+        "T20",
+        "T21",
+        "T23"
+      ],
+      "diagnostic_correct": 15,
+      "wrong": [
+        "T02",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T10",
+        "T13",
+        "T14",
+        "T17",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "fixed": [],
+      "broken": [],
+      "items": {
+        "T01": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T02": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T03": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T04": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T05": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T06": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T07": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T08": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T09": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T10": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T11": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T12": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T13": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T14": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T15": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T16": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T17": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T18": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T19": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T20": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T21": {
+          "gold": "信息不足",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T22": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T23": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T24": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    },
+    "decompose": {
+      "n": 24,
+      "generation_seconds": 6.965,
+      "input_tokens": 3974,
+      "output_tokens": 1698,
+      "hit_limit": 0,
+      "correct": 8,
+      "by_level": {
+        "simple": 2,
+        "complex": 6
+      },
+      "format_errors": [
+        "T02",
+        "T05",
+        "T10",
+        "T11",
+        "T22"
+      ],
+      "diagnostic_correct": 9,
+      "wrong": [
+        "T01",
+        "T02",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T10",
+        "T11",
+        "T13",
+        "T14",
+        "T16",
+        "T17",
+        "T20",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "fixed": [
+        "T19",
+        "T21"
+      ],
+      "broken": [
+        "T01",
+        "T11",
+        "T16"
+      ],
+      "items": {
+        "T01": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T02": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T03": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T04": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T05": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T06": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T07": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T08": {
+          "gold": "允许",
+          "predicted": "不允许",
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T09": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T10": {
+          "gold": "允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T11": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T12": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T13": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T14": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T15": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T16": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T17": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T18": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T19": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T20": {
+          "gold": "不允许",
+          "predicted": "允许",
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T21": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T22": {
+          "gold": "不允许",
+          "predicted": null,
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T23": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T24": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    },
+    "length_control": {
+      "n": 24,
+      "generation_seconds": 2.671,
+      "input_tokens": 4022,
+      "output_tokens": 452,
+      "hit_limit": 0,
+      "correct": 15,
+      "by_level": {
+        "simple": 4,
+        "complex": 11
+      },
+      "format_errors": [],
+      "diagnostic_correct": 15,
+      "wrong": [
+        "T02",
+        "T05",
+        "T07",
+        "T14",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "fixed": [
+        "T06",
+        "T08",
+        "T10",
+        "T13",
+        "T17",
+        "T19"
+      ],
+      "broken": [],
+      "items": {
+        "T01": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T02": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T03": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T04": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T05": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T06": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T07": {
+          "gold": "不允许",
+          "predicted": "允许",
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T08": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T09": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T10": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T11": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T12": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T13": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T14": {
+          "gold": "允许",
+          "predicted": "不允许",
+          "correct": false,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T15": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T16": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T17": {
+          "gold": "不允许",
+          "predicted": "不允许",
+          "correct": true,
+          "diagnostic_label": "不允许",
+          "truncated": false
+        },
+        "T18": {
+          "gold": "信息不足",
+          "predicted": "信息不足",
+          "correct": true,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T19": {
+          "gold": "允许",
+          "predicted": "允许",
+          "correct": true,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T20": {
+          "gold": "不允许",
+          "predicted": "允许",
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T21": {
+          "gold": "信息不足",
+          "predicted": "允许",
+          "correct": false,
+          "diagnostic_label": "允许",
+          "truncated": false
+        },
+        "T22": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T23": {
+          "gold": "允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        },
+        "T24": {
+          "gold": "不允许",
+          "predicted": "信息不足",
+          "correct": false,
+          "diagnostic_label": "信息不足",
+          "truncated": false
+        }
+      }
+    }
+  }
+}

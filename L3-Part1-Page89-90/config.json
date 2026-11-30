@@ -1,0 +1,10 @@
+{
+  "system": "你是一名中英翻译助手。",
+  "task": "请把最后提供的中文诗词正文翻译成英语。",
+  "variants": {
+    "direct": "",
+    "criteria": "\n保留原文的关键意象、人物关系、否定和转折，不补写原文没有的动作或解释。英文应自然易读，不要求押韵。按原文分行，只输出英文译文，不加标题、编号或说明。",
+    "examples": "\n示例一：\n莫把松声认作雨，\n空山一夜未沾衣。\n英文：\nDo not mistake the pines' rustle for rain.\nAll night in the empty hills, my clothes stayed dry.\n\n示例二：\n小窗灯灭人未寝，\n一枝斜影在疏帘。\n英文：\nThe lamp at the little window is out, but someone is still awake.\nThe slanting shadow of a branch falls across the thin screen."
+  },
+  "max_new_tokens": 384
+}

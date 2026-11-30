@@ -1,0 +1,48 @@
+{
+  "utc": "2026-11-30T11:10:48.335844+00:00",
+  "split": "test",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "input_sha256": {
+    "config.json": "fba41e63f104fb0fa79540690b40e0a8d6a70db4b27252e47142b76e181d49c5",
+    "data.jsonl": "b69355d97d23230201966f2d74664134912f36093f42bab555117508d9b37d02",
+    "PROTOCOL.md": "f315835db0afd1fa002548835975c5933f1cf3c7ed61a5ce8800b780d4b45200"
+  },
+  "model_config_sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+  "runner_sha256": "b863382d0f153dd90e9321d16380c05c31dfc163ad8deb8ab3c08ba465344fc2",
+  "torch": "2.7.1+cu118",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA H20",
+  "dtype": "bfloat16",
+  "batch": 8,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 384,
+    "temperature": null,
+    "top_k": null,
+    "top_p": null,
+    "repetition_penalty": 1.1
+  },
+  "metrics": {
+    "direct": {
+      "n": 6,
+      "generation_seconds": 2.14,
+      "input_tokens": 405,
+      "output_tokens": 334,
+      "hit_limit": 0
+    },
+    "criteria": {
+      "n": 6,
+      "generation_seconds": 1.765,
+      "input_tokens": 711,
+      "output_tokens": 326,
+      "hit_limit": 0
+    },
+    "examples": {
+      "n": 6,
+      "generation_seconds": 1.996,
+      "input_tokens": 981,
+      "output_tokens": 368,
+      "hit_limit": 0
+    }
+  }
+}

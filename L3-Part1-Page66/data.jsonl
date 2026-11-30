@@ -1,0 +1,30 @@
+{"id":"D01","split":"dev","family":"dev_two_credentials","level":"complex","gold":"不允许","input":"【设备室】只有同时持有效借用卡和纸质预约单，才能领设备。林有有效借用卡，没有纸质预约单。林可以领设备吗？"}
+{"id":"D02","split":"dev","family":"dev_two_credentials","level":"complex","gold":"允许","input":"【设备室】同时持有效借用卡和纸质预约单即可领设备。韩的两份凭证均有效。韩可以领设备吗？"}
+{"id":"D03","split":"dev","family":"dev_nested_waiver","level":"complex","gold":"不允许","input":"【夜间阅览】夜间原则上不接待访客。员工邀请的访客可进入，但遇消防检修，邀请不再有效。范获员工邀请，今夜消防检修。范今夜可以进吗？"}
+{"id":"D04","split":"dev","family":"dev_nested_waiver","level":"complex","gold":"允许","input":"【夜间阅览】夜间原则上不接待访客。员工邀请的访客可进入，但遇消防检修，邀请不再有效。贺获员工邀请，今夜没有检修。贺今夜可以进吗？"}
+{"id":"D05","split":"dev","family":"dev_status","level":"complex","gold":"信息不足","input":"【录音间】访客只能在房间空闲时使用，空闲时即可预约。系统没有发布今早占用信息。现在可以使用吗？"}
+{"id":"D06","split":"dev","family":"dev_needed_not_enough","level":"complex","gold":"信息不足","input":"【复印室】要领耗材，必须先签收器材；签收之后仍需管理员批准。唐已经签收器材，管理员是否批准没有记录。唐能领耗材吗？"}
+{"id":"T01","split":"test","family":"explicit_order","level":"simple","gold":"允许","input":"【校刊室】本月准许许同学取走样刊。许同学今天申请取走样刊，今天在本月。可以吗？"}
+{"id":"T02","split":"test","family":"explicit_order","level":"simple","gold":"不允许","input":"【储藏室】今天不向陆同学开放。陆同学今天想进储藏室。可以吗？"}
+{"id":"T03","split":"test","family":"explicit_order","level":"simple","gold":"信息不足","input":"【展室】通知只公布展室地址，未说明访客是否允许进入。今天访客能进去吗？"}
+{"id":"T04","split":"test","family":"ordinary_category","level":"simple","gold":"允许","input":"【社团】正式成员可报名。袁是正式成员。袁可以报名吗？"}
+{"id":"T05","split":"test","family":"ordinary_category","level":"simple","gold":"不允许","input":"【工坊】临时访客不得触碰展品。罗是临时访客。罗可以触碰展品吗？"}
+{"id":"T06","split":"test","family":"ordinary_category","level":"simple","gold":"允许","input":"【咨询台】居民可以领取一本手册。李是本地居民。李可以领一本吗？"}
+{"id":"T07","split":"test","family":"negative_blocker","level":"complex","gold":"不允许","input":"【补选】未交报告者不得补选；只要已交报告即可补选。狄没有交报告，但没有受到其他处分。他能补选吗？"}
+{"id":"T08","split":"test","family":"negative_blocker","level":"complex","gold":"允许","input":"【补选】未交报告者不得补选；只要已交报告即可补选。梅已交报告，不曾申请缓交。她能补选吗？"}
+{"id":"T09","split":"test","family":"negative_blocker","level":"complex","gold":"信息不足","input":"【补选】未交报告者不得补选；只要已交报告即可补选。白没有申请缓交，材料并未说明她交没交报告。她能补选吗？"}
+{"id":"T10","split":"test","family":"closed_or","level":"complex","gold":"允许","input":"【展览布置】持有效通行证或有当班老师陪同，两者任一即可进场，两个条件都不满足则不能进。凌没有证，有当班老师陪同。她能进场吗？"}
+{"id":"T11","split":"test","family":"closed_or","level":"complex","gold":"不允许","input":"【展览布置】持有效通行证或有当班老师陪同，两者任一即可进场，两个条件都不满足则不能进。屈没有证，也没有老师陪同。能进场吗？"}
+{"id":"T12","split":"test","family":"closed_or","level":"complex","gold":"信息不足","input":"【展览布置】持有效通行证或有当班老师陪同，两者任一即可进场，两个条件都不满足则不能进。丁没有证，通知没说明有无老师陪同。能进场吗？"}
+{"id":"T13","split":"test","family":"exclusive_or","level":"complex","gold":"不允许","input":"【比赛】单项组只接受正好报了一项的人，零项或两项均不接收。蒋报了跳远和短跑两项。她可以进入单项组吗？"}
+{"id":"T14","split":"test","family":"exclusive_or","level":"complex","gold":"允许","input":"【比赛】单项组只接受正好报了一项的人，零项或两项均不接收。姚只报了短跑，没有报跳远。她可以进入单项组吗？"}
+{"id":"T15","split":"test","family":"exclusive_or","level":"complex","gold":"信息不足","input":"【比赛】单项组只接受正好报了一项的人，零项或两项均不接收。赵报了跳远；短跑名单未公布，也没有赵是否报名的记录。她可以进入单项组吗？"}
+{"id":"T16","split":"test","family":"exception_gate","level":"complex","gold":"允许","input":"【食堂后门】后门通常不许访客通行。只有同时出示施工单、并由负责人陪同的访客才可例外通行。高是访客，出示了施工单，负责人也陪同。能从后门进吗？"}
+{"id":"T17","split":"test","family":"exception_gate","level":"complex","gold":"不允许","input":"【食堂后门】后门通常不许访客通行。只有同时出示施工单、并由负责人陪同的访客才可例外通行。田是访客，出示了施工单，但没有负责人陪同。能从后门进吗？"}
+{"id":"T18","split":"test","family":"exception_gate","level":"complex","gold":"信息不足","input":"【食堂后门】后门通常不许访客通行。只有同时出示施工单、并由负责人陪同的访客才可例外通行。郑是访客，出示了施工单；记录里没有负责人是否陪同的信息。能从后门进吗？"}
+{"id":"T19","split":"test","family":"deadline_override","level":"complex","gold":"允许","input":"【补交】周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天也算。任获延期至周六 12:00，周六 11:50 交件。可以受理吗？"}
+{"id":"T20","split":"test","family":"deadline_override","level":"complex","gold":"不允许","input":"【补交】周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天也算。汤没有延期，周五 17:01 交件。可以受理吗？"}
+{"id":"T21","split":"test","family":"deadline_override","level":"complex","gold":"信息不足","input":"【补交】周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天也算。桑周五 17:05 交件，系统没显示她是否获得延期。可以受理吗？"}
+{"id":"T22","split":"test","family":"waiver_scope","level":"complex","gold":"不允许","input":"【器材外借】许可证和安全培训两项都满足才可外借。教职工免许可证，但仍须安全培训。董是教职工，没许可证也没培训。可以外借吗？"}
+{"id":"T23","split":"test","family":"waiver_scope","level":"complex","gold":"允许","input":"【器材外借】许可证和安全培训两项都满足才可外借。教职工免许可证，但仍须安全培训。冯是教职工，参加过培训，没有许可证。可以外借吗？"}
+{"id":"T24","split":"test","family":"waiver_scope","level":"complex","gold":"不允许","input":"【器材外借】许可证和安全培训两项都满足才可外借。教职工免许可证，但仍须安全培训。马不是教职工，参加过培训，但是没有许可证，也没有记录他是否借过器材。可以外借吗？"}

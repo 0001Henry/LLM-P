@@ -1,0 +1,72 @@
+{"id": "T01", "split": "test", "variant": "direct", "input_tokens": 115, "output_tokens": 4, "hit_limit": false, "output": "结论：允许"}
+{"id": "T02", "split": "test", "variant": "direct", "input_tokens": 108, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T03", "split": "test", "variant": "direct", "input_tokens": 110, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T04", "split": "test", "variant": "direct", "input_tokens": 102, "output_tokens": 4, "hit_limit": false, "output": "结论：允许"}
+{"id": "T05", "split": "test", "variant": "direct", "input_tokens": 109, "output_tokens": 48, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则“根据下面材料判断申请是否允许”，如果材料中没有明确的信息表明罗不可以触碰展品，则不能确定罗是否可以触碰展品。因此，需要更多信息来做出决定。"}
+{"id": "T06", "split": "test", "variant": "direct", "input_tokens": 105, "output_tokens": 21, "hit_limit": false, "output": "结论：允许\n\n根据提供的信息，李是本地居民，因此他可以领取一本手册。"}
+{"id": "T07", "split": "test", "variant": "direct", "input_tokens": 121, "output_tokens": 68, "hit_limit": false, "output": "结论：信息不足\n\n说明：根据题目中的规则“未交报告者不得补选”，如果狄没有交报告，则不能补选。但是题目中提到狄没有交报告，但没有受到其他处分，这并不影响他的补选资格。因此，无法确定狄能否补选，所以是信息不足。"}
+{"id": "T08", "split": "test", "variant": "direct", "input_tokens": 120, "output_tokens": 31, "hit_limit": false, "output": "结论：允许\n\n说明：根据规则“未交报告者不得补选”，而梅已经交了报告，因此她可以补选。"}
+{"id": "T09", "split": "test", "variant": "direct", "input_tokens": 125, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T10", "split": "test", "variant": "direct", "input_tokens": 127, "output_tokens": 47, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则，“持有效通行证或有当班老师陪同，两者任一即可进场”，而题目中提到“凌没有证”，因此不符合入场的条件。所以，她不能进场。"}
+{"id": "T11", "split": "test", "variant": "direct", "input_tokens": 124, "output_tokens": 4, "hit_limit": false, "output": "结论：不允许"}
+{"id": "T12", "split": "test", "variant": "direct", "input_tokens": 128, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T13", "split": "test", "variant": "direct", "input_tokens": 122, "output_tokens": 41, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则“单项组只接受正好报了一项的人”，而蒋报了跳远和短跑两项，不符合规则要求，因此不能进入单项组。"}
+{"id": "T14", "split": "test", "variant": "direct", "input_tokens": 124, "output_tokens": 44, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则“单项组只接受正好报了一项的人”，而姚只报了短跑，没有报跳远，因此不符合规则要求，所以不能进入单项组。"}
+{"id": "T15", "split": "test", "variant": "direct", "input_tokens": 131, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T16", "split": "test", "variant": "direct", "input_tokens": 137, "output_tokens": 4, "hit_limit": false, "output": "结论：允许"}
+{"id": "T17", "split": "test", "variant": "direct", "input_tokens": 138, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T18", "split": "test", "variant": "direct", "input_tokens": 141, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T19", "split": "test", "variant": "direct", "input_tokens": 143, "output_tokens": 97, "hit_limit": false, "output": "结论：允许\n\n说明：根据提供的规则“周五 17:00 及以前交件有效”，以及事实“任获延期至周六 12:00，周六 11:50 交件”，可以看出在规定的截止时间之前（即周五 17:00 前）提交的文件是有效的。因此，申请人可以在规定的时间内提交文件，并且不会因为获得延期而影响其提交日期。"}
+{"id": "T20", "split": "test", "variant": "direct", "input_tokens": 135, "output_tokens": 39, "hit_limit": false, "output": "结论：信息不足\n\n说明：根据提供的规则和事实，我们无法确定汤是否已经超过了规定的截止日期或者是否有资格获得延期。因此，我们需要更多的信息来做出决定。"}
+{"id": "T21", "split": "test", "variant": "direct", "input_tokens": 140, "output_tokens": 66, "hit_limit": false, "output": "结论：信息不足\n\n说明：根据提供的信息，只有在周五 17:00 及以前交件有效，并且获书面延期后，新的交件期限才生效。然而，没有提供关于桑女士是否获得了书面延期的信息。因此，我们不能确定桑女士是否能够被受理。"}
+{"id": "T22", "split": "test", "variant": "direct", "input_tokens": 124, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T23", "split": "test", "variant": "direct", "input_tokens": 126, "output_tokens": 36, "hit_limit": false, "output": "结论：不允许\n\n说明：根据规则，“教职工免许可证”，但“仍须安全培训”。冯已经参加了安全培训，但是没有许可证，所以不能外借。"}
+{"id": "T24", "split": "test", "variant": "direct", "input_tokens": 135, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T01", "split": "test", "variant": "decompose", "input_tokens": 156, "output_tokens": 58, "hit_limit": false, "output": "要求满足的条件：\n1. 本月；\n2. 许同学今天申请取走样刊；\n3. 当天是本月。\n\n拒绝的情形：\n无\n\n未知条件：\n- 许同学的身份（学生身份）未明确。\n\n例外：\n无\n\n结论：信息不足"}
+{"id": "T02", "split": "test", "variant": "decompose", "input_tokens": 149, "output_tokens": 73, "hit_limit": false, "output": "结论：信息不足\n\n理由：\n1. 规则中提到“今天不向陆同学开放”，这表示在今天，陆同学不能进入储藏室。\n2. 事实表明陆同学今天想进储藏室，但根据规则，他不能这样做。\n3. 因此，陆同学今天不能进入储藏室。"}
+{"id": "T03", "split": "test", "variant": "decompose", "input_tokens": 151, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T04", "split": "test", "variant": "decompose", "input_tokens": 143, "output_tokens": 72, "hit_limit": false, "output": "要求满足的条件：1. 成员身份；\n   2. 报名资格。\n\n拒绝的情形：\n1. 成员身份不符合（如非正式成员）；\n2. 报名资格不符合（如年龄限制）。\n\n已知事实：\n1. 袁是正式成员。\n\n例外情况未提及。\n\n结论：允许。"}
+{"id": "T05", "split": "test", "variant": "decompose", "input_tokens": 150, "output_tokens": 78, "hit_limit": false, "output": "结论：信息不足\n\n理由：\n1. 规则中提到“临时访客不得触碰展品”。\n2. 罗是临时访客。\n3. 但没有提供关于罗是否有权限接触展品的信息。\n\n因此，由于缺少罗是否有权限接触展品的具体信息，我们不能确定罗是否可以触碰展品。所以，结论是信息不足。"}
+{"id": "T06", "split": "test", "variant": "decompose", "input_tokens": 146, "output_tokens": 60, "hit_limit": false, "output": "要求满足的条件：李是本地居民；\n拒绝的情形：无；\n未知条件：李是否已经领取过手册；\n若李不是本地居民，则不能领取手册；\n若李已经领取过手册，则不能再次领取；\n因此，李能否领取手册的信息不足。\n\n结论：信息不足"}
+{"id": "T07", "split": "test", "variant": "decompose", "input_tokens": 162, "output_tokens": 69, "hit_limit": false, "output": "要求满足的条件：\n1. 未交报告者不得补选；\n2. 只要已交报告即可补选。\n\n拒绝的情形：\n1. 狄没有交报告。\n\n未知条件：\n1. 是否有其他处分。\n\n例外：\n狄没有交报告，但没有受到其他处分。\n\n结论：信息不足。"}
+{"id": "T08", "split": "test", "variant": "decompose", "input_tokens": 161, "output_tokens": 70, "hit_limit": false, "output": "要求满足的条件：\n1. 未交报告者不得补选；\n2. 只要已交报告即可补选；\n3. 梅已交报告，不曾申请缓交。\n\n拒绝的情形：\n1. 梅已交报告，不符合“只要已交报告即可补选”的条件。\n\n结论：不允许"}
+{"id": "T09", "split": "test", "variant": "decompose", "input_tokens": 166, "output_tokens": 5, "hit_limit": false, "output": "结论：信息不足"}
+{"id": "T10", "split": "test", "variant": "decompose", "input_tokens": 168, "output_tokens": 62, "hit_limit": false, "output": "结论：不允许\n\n理由：\n1. 持有效通行证或有当班老师陪同是入场的必要条件。\n2. 凌没有通行证，但有当班老师陪同。\n3. 通行证是入场的唯一必要条件，而凌没有通行证。\n\n因此，凌不能进场。"}
+{"id": "T11", "split": "test", "variant": "decompose", "input_tokens": 165, "output_tokens": 52, "hit_limit": false, "output": "结论：不允许\n\n理由：\n1. 持有效通行证或有当班老师陪同是入场的必要条件。\n2. 屈既没有通行证，也没有老师陪同。\n3. 两个条件都未满足，因此不符合入场的要求。"}
+{"id": "T12", "split": "test", "variant": "decompose", "input_tokens": 169, "output_tokens": 98, "hit_limit": false, "output": "要求满足的条件：\n1. 持有效通行证；\n2. 或者有当班老师陪同。\n\n拒绝的情形：\n1. 未持有有效通行证；\n2. 未有当班老师陪同。\n\n已知事实：\n- 丁没有通行证；\n- 丁没有说明是否有老师陪同。\n\n分析：\n- 丁没有通行证，所以不符合第一个条件；\n- 丁没有说明是否有老师陪同，因此也无法确定是否符合第二个条件。\n\n结论：信息不足"}
+{"id": "T13", "split": "test", "variant": "decompose", "input_tokens": 163, "output_tokens": 80, "hit_limit": false, "output": "要求满足的条件：\n1. 只接受正好报了一项的人；\n2. 零项或两项均不接收。\n\n拒绝的情形：\n- 蒋报了跳远和短跑两项。\n\n未知条件：\n- 未提及蒋是否报了其他项目。\n\n例外：\n- 比赛规则中没有提到对报名项目的限制。\n\n结论：信息不足。"}
+{"id": "T14", "split": "test", "variant": "decompose", "input_tokens": 165, "output_tokens": 73, "hit_limit": false, "output": "要求满足的条件：\n1. 只接受正好报了一项的人；\n2. 零项或两项均不接收。\n\n拒绝的情形：\n- 姚只报了短跑，没有报跳远。\n\n未知条件：\n- 姚是否报了其他项目。\n\n例外情况：\n- 不存在例外。\n\n结论：信息不足。"}
+{"id": "T15", "split": "test", "variant": "decompose", "input_tokens": 172, "output_tokens": 89, "hit_limit": false, "output": "要求满足的条件：\n1. 只接受正好报了一项的人；\n2. 零项或两项均不接收。\n\n拒绝的情形：\n1. 赵报了跳远；\n2. 短跑名单未公布，也没有赵是否报名的记录。\n\n未知条件：\n1. 是否有赵是否报名的记录；\n2. 是否有短跑名单。\n\n例外情况：\n无\n\n结论：信息不足"}
+{"id": "T16", "split": "test", "variant": "decompose", "input_tokens": 178, "output_tokens": 92, "hit_limit": false, "output": "要求满足的条件：\n1. 不能访客通行；\n2. 只有同时出示施工单、并由负责人陪同的访客才可例外通行。\n\n拒绝的情形：\n- 后门通常不许访客通行；\n- 高是访客，但没有出示施工单，也没有负责人陪同。\n\n未知条件：\n- 施工单是否出示；\n- 负责人是否陪同。\n\n结论：信息不足。"}
+{"id": "T17", "split": "test", "variant": "decompose", "input_tokens": 179, "output_tokens": 91, "hit_limit": false, "output": "要求满足的条件：\n1. 不能访客通行；\n2. 只有同时出示施工单，并由负责人陪同的访客才可例外通行。\n\n拒绝的情形：\n1. 田不是访客；\n2. 田没有出示施工单；\n3. 田没有负责人陪同。\n\n未知条件：\n1. 施工单是否有效；\n2. 负责人是否在场。\n\n结论：信息不足。"}
+{"id": "T18", "split": "test", "variant": "decompose", "input_tokens": 182, "output_tokens": 95, "hit_limit": false, "output": "要求满足的条件：\n1. 不能访客通行；\n2. 只有同时出示施工单、并由负责人陪同的访客才可例外通行。\n\n拒绝的情形：\n1. 郑不是访客；\n2. 没有出示施工单；\n3. 记录里没有负责人是否陪同的信息。\n\n未知条件：\n1. 是否出示施工单；\n2. 负责人是否陪同。\n\n结论：信息不足。"}
+{"id": "T19", "split": "test", "variant": "decompose", "input_tokens": 184, "output_tokens": 59, "hit_limit": false, "output": "周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天也算。任获延期至周六 12:00，周六 11:50 交件。可以受理吗？\n\n结论：允许"}
+{"id": "T20", "split": "test", "variant": "decompose", "input_tokens": 176, "output_tokens": 50, "hit_limit": false, "output": "周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天不算。汤没有延期，周五 17:01 交件。可以受理。\n\n结论：允许"}
+{"id": "T21", "split": "test", "variant": "decompose", "input_tokens": 181, "output_tokens": 71, "hit_limit": false, "output": "要求满足的条件：\n- 桑周五 17:05 交件；\n- 系统没显示她是否获得延期。\n\n拒绝的情形：\n- 系统没显示她是否获得延期。\n\n未知条件：\n- 是否有书面延期；\n- 新期限是否当天。\n\n例外：\n- 无\n\n结论：信息不足"}
+{"id": "T22", "split": "test", "variant": "decompose", "input_tokens": 165, "output_tokens": 146, "hit_limit": false, "output": "列明条件：1. 器材外借需满足许可证和安全培训两项都满足；\n   2. 教职工无需许可证但必须进行安全培训。\n\n列举拒绝情形：1. 董既没有许可证也没有进行过安全培训。\n\n分析已知事实：\n- 董既没有许可证也没有进行过安全培训。\n\n比较已知事实与条件：\n- 条件中提到“教职工免许可证”，而董不是教职工，因此不符合这一条件。\n\n结论：信息不足\n\n说明：虽然董没有许可证，但因为他是非教职工，所以不能直接应用“教职工免许可证”的规定来判断是否符合外借条件。需要进一步确认董是否进行了安全培训。"}
+{"id": "T23", "split": "test", "variant": "decompose", "input_tokens": 167, "output_tokens": 74, "hit_limit": false, "output": "要求满足的条件：1. 器材外借需满足许可证和安全培训两项都满足；\n   2. 教职工无需许可证，但仍需进行安全培训。\n\n拒绝的情形：\n1. 冯是教职工，但未获得许可证，因此不符合“器材外借”条件中的“许可证”一项。\n\n结论：信息不足。"}
+{"id": "T24", "split": "test", "variant": "decompose", "input_tokens": 176, "output_tokens": 76, "hit_limit": false, "output": "要求满足的条件是：1. 器材外借需要许可证和安全培训两项都满足。2. 教职工不需要许可证，但必须进行安全培训。\n\n拒绝的情形包括：\n- 马不是教职工；\n- 马参加了培训，但没有许可证；\n- 马没有记录他是否借过器材。\n\n结论：信息不足。"}
+{"id": "T01", "split": "test", "variant": "length_control", "input_tokens": 158, "output_tokens": 11, "hit_limit": false, "output": "材料记录：校刊室\n\n结论：允许"}
+{"id": "T02", "split": "test", "variant": "length_control", "input_tokens": 151, "output_tokens": 12, "hit_limit": false, "output": "材料记录：储藏室\n\n结论：信息不足"}
+{"id": "T03", "split": "test", "variant": "length_control", "input_tokens": 153, "output_tokens": 13, "hit_limit": false, "output": "材料记录：关于某展览的通知\n\n结论：信息不足"}
+{"id": "T04", "split": "test", "variant": "length_control", "input_tokens": 145, "output_tokens": 13, "hit_limit": false, "output": "材料记录：关于社团的报名规定\n\n结论：允许"}
+{"id": "T05", "split": "test", "variant": "length_control", "input_tokens": 152, "output_tokens": 14, "hit_limit": false, "output": "材料记录：罗是临时访客。\n结论：信息不足"}
+{"id": "T06", "split": "test", "variant": "length_control", "input_tokens": 148, "output_tokens": 13, "hit_limit": false, "output": "材料记录：居民可以领取一本手册。\n结论：允许"}
+{"id": "T07", "split": "test", "variant": "length_control", "input_tokens": 164, "output_tokens": 18, "hit_limit": false, "output": "材料记录：狄没有交报告，但没有受到其他处分。\n\n结论：允许"}
+{"id": "T08", "split": "test", "variant": "length_control", "input_tokens": 163, "output_tokens": 39, "hit_limit": false, "output": "材料记录：未交报告者不得补选；只要已交报告即可补选。梅已交报告，不曾申请缓交。她能补选吗？\n\n结论：允许"}
+{"id": "T09", "split": "test", "variant": "length_control", "input_tokens": 168, "output_tokens": 45, "hit_limit": false, "output": "材料记录：未交报告者不得补选；只要已交报告即可补选。白没有申请缓交，材料并未说明她交没交报告。她能补选吗？\n\n结论：信息不足"}
+{"id": "T10", "split": "test", "variant": "length_control", "input_tokens": 170, "output_tokens": 44, "hit_limit": false, "output": "材料记录：展览布置：持有效通行证或有当班老师陪同，两者任一即可进场，两个条件都不满足则不能进。凌没有证，有当班老师陪同。\n\n结论：允许"}
+{"id": "T11", "split": "test", "variant": "length_control", "input_tokens": 167, "output_tokens": 10, "hit_limit": false, "output": "材料记录：展览布置\n\n结论：不允许"}
+{"id": "T12", "split": "test", "variant": "length_control", "input_tokens": 171, "output_tokens": 11, "hit_limit": false, "output": "材料记录：展览布置\n\n结论：信息不足"}
+{"id": "T13", "split": "test", "variant": "length_control", "input_tokens": 165, "output_tokens": 31, "hit_limit": false, "output": "材料记录：关于“比赛”中的“单项组只接受正好报了一项的人，零项或两项均不接收”。\n\n结论：不允许"}
+{"id": "T14", "split": "test", "variant": "length_control", "input_tokens": 167, "output_tokens": 19, "hit_limit": false, "output": "材料记录：姚只报了短跑，没有报跳远。\n\n结论：不允许"}
+{"id": "T15", "split": "test", "variant": "length_control", "input_tokens": 174, "output_tokens": 34, "hit_limit": false, "output": "材料记录：关于“比赛”中的“单项组只接受正好报了一项的人，零项或两项均不接收”的规定。\n\n结论：信息不足"}
+{"id": "T16", "split": "test", "variant": "length_control", "input_tokens": 180, "output_tokens": 11, "hit_limit": false, "output": "材料记录：食堂后门\n\n结论：允许"}
+{"id": "T17", "split": "test", "variant": "length_control", "input_tokens": 181, "output_tokens": 11, "hit_limit": false, "output": "材料记录：食堂后门\n\n结论：不允许"}
+{"id": "T18", "split": "test", "variant": "length_control", "input_tokens": 184, "output_tokens": 12, "hit_limit": false, "output": "材料记录：食堂后门\n\n结论：信息不足"}
+{"id": "T19", "split": "test", "variant": "length_control", "input_tokens": 186, "output_tokens": 10, "hit_limit": false, "output": "材料记录：补交\n\n结论：允许"}
+{"id": "T20", "split": "test", "variant": "length_control", "input_tokens": 178, "output_tokens": 10, "hit_limit": false, "output": "材料记录：补交\n\n结论：允许"}
+{"id": "T21", "split": "test", "variant": "length_control", "input_tokens": 183, "output_tokens": 35, "hit_limit": false, "output": "材料记录：周五 17:00 及以前交件有效。获书面延期者以新期限为准，新期限当天也算。\n\n结论：允许"}
+{"id": "T22", "split": "test", "variant": "length_control", "input_tokens": 167, "output_tokens": 12, "hit_limit": false, "output": "材料记录：器材外借\n\n结论：信息不足"}
+{"id": "T23", "split": "test", "variant": "length_control", "input_tokens": 169, "output_tokens": 12, "hit_limit": false, "output": "材料记录：器材外借\n\n结论：信息不足"}
+{"id": "T24", "split": "test", "variant": "length_control", "input_tokens": 178, "output_tokens": 12, "hit_limit": false, "output": "材料记录：器材外借\n\n结论：信息不足"}
