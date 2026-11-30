@@ -5,11 +5,11 @@ INFO:gensim.utils:Dictionary lifecycle event {'msg': "built Dictionary<49865 uni
 INFO:gensim.corpora.dictionary:discarding 29865 tokens: [('不论什么', 1), ('不容许', 1), ('势所必然', 1), ('各党派', 1), ('抵触情绪', 1), ('恭贺新禧', 1), ('国务院台湾事务办公室', 1), ('陈云林', 1), ('中国民主同盟', 1), ('共青团中央书记处', 1)]...
 INFO:gensim.corpora.dictionary:keeping 20000 tokens which were in no less than 2 and no more than 11942 (=95.0%) documents
 INFO:gensim.corpora.dictionary:resulting dictionary: Dictionary<20000 unique tokens: ['三周年', '主席', '发表', '各界', '江泽民']...>
-INFO:gensim.utils:Dictionary lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/dictionary.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:46.855561', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/dictionary.gensim
+INFO:gensim.utils:Dictionary lifecycle event {'fname_or_handle': './hw2/models/dictionary.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:46.855561', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:saved ./hw2/models/dictionary.gensim
 WARNING:gensim.models.tfidfmodel:constructor received both corpus and explicit inverse document frequencies; ignoring the corpus
-INFO:gensim.utils:TfidfModel lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/tfidf.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:47.115091', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/tfidf.gensim
+INFO:gensim.utils:TfidfModel lifecycle event {'fname_or_handle': './hw2/models/tfidf.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:47.115091', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:saved ./hw2/models/tfidf.gensim
 INFO:gensim.models.lsimodel:using serial LSI version on this node
 INFO:gensim.models.lsimodel:updating model with new documents
 INFO:gensim.models.lsimodel:preparing a new chunk of documents
@@ -26,12 +26,12 @@ INFO:gensim.models.lsimodel:topic #2(6.225): -0.263*"伊拉克" + -0.190*"两" +
 INFO:gensim.models.lsimodel:topic #3(5.887): -0.269*"我" + 0.204*"发展" + 0.177*"经济" + 0.155*"建设" + -0.155*"伊拉克" + -0.131*"人" + -0.113*"他" + -0.112*"时" + 0.100*"新华社" + -0.100*"不"
 INFO:gensim.models.lsimodel:topic #4(5.695): -0.260*"企业" + -0.217*"伊拉克" + 0.206*"我" + 0.173*"他" + 0.169*"同志" + -0.146*"经济" + 0.144*"中国" + -0.128*"核查" + 0.126*"我们" + -0.114*"美国"
 INFO:gensim.utils:LsiModel lifecycle event {'msg': 'trained LsiModel<num_terms=20000, num_topics=64, decay=1.0, chunksize=20000> in 0.96s', 'datetime': '2026-10-24T14:16:48.230905', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'created'}
-INFO:gensim.utils:Projection lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/lsi.gensim.projection', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:48.231192', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/lsi.gensim.projection
-INFO:gensim.utils:LsiModel lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/lsi.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': ['projection', 'dispatcher'], 'datetime': '2026-10-24T14:16:48.232962', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:Projection lifecycle event {'fname_or_handle': './hw2/models/lsi.gensim.projection', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:48.231192', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:saved ./hw2/models/lsi.gensim.projection
+INFO:gensim.utils:LsiModel lifecycle event {'fname_or_handle': './hw2/models/lsi.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': ['projection', 'dispatcher'], 'datetime': '2026-10-24T14:16:48.232962', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
 INFO:gensim.utils:not storing attribute projection
 INFO:gensim.utils:not storing attribute dispatcher
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/lsi.gensim
+INFO:gensim.utils:saved ./hw2/models/lsi.gensim
 INFO:gensim.utils:Word2Vec lifecycle event {'params': 'Word2Vec<vocab=0, vector_size=64, alpha=0.025>', 'datetime': '2026-10-24T14:16:48.282329', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'created'}
 INFO:gensim.models.word2vec:collecting all words and their counts
 INFO:gensim.models.word2vec:PROGRESS: at sentence #0, processed 0 words, keeping 0 word types
@@ -58,9 +58,9 @@ INFO:gensim.models.word2vec:EPOCH 3: training on 625843 raw words (523141 effect
 INFO:gensim.models.word2vec:EPOCH 4 - PROGRESS: at 89.09% examples, 453038 words/s, in_qsize 1, out_qsize 0
 INFO:gensim.models.word2vec:EPOCH 4: training on 625843 raw words (522966 effective words) took 1.2s, 452209 effective words/s
 INFO:gensim.utils:Word2Vec lifecycle event {'msg': 'training on 3129215 raw words (2615160 effective words) took 5.8s, 451956 effective words/s', 'datetime': '2026-10-24T14:16:54.188762', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'train'}
-INFO:gensim.utils:Word2Vec lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/Word2Vec.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:54.189379', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:Word2Vec lifecycle event {'fname_or_handle': './hw2/models/Word2Vec.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:16:54.189379', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
 INFO:gensim.utils:not storing attribute cum_table
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/Word2Vec.gensim
+INFO:gensim.utils:saved ./hw2/models/Word2Vec.gensim
 INFO:gensim.utils:FastText lifecycle event {'params': 'FastText<vocab=0, vector_size=64, alpha=0.025>', 'datetime': '2026-10-24T14:16:54.448043', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'created'}
 INFO:gensim.models.word2vec:collecting all words and their counts
 INFO:gensim.models.word2vec:PROGRESS: at sentence #0, processed 0 words, keeping 0 word types
@@ -87,11 +87,11 @@ INFO:gensim.models.word2vec:EPOCH 3: training on 625843 raw words (523141 effect
 INFO:gensim.models.word2vec:EPOCH 4 - PROGRESS: at 66.41% examples, 312774 words/s, in_qsize 1, out_qsize 0
 INFO:gensim.models.word2vec:EPOCH 4: training on 625843 raw words (522966 effective words) took 1.7s, 310952 effective words/s
 INFO:gensim.utils:FastText lifecycle event {'msg': 'training on 3129215 raw words (2615160 effective words) took 8.4s, 310755 effective words/s', 'datetime': '2026-10-24T14:17:03.105933', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'train'}
-INFO:gensim.utils:FastText lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/FastText-2-4.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:17:03.178078', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:FastText lifecycle event {'fname_or_handle': './hw2/models/FastText-2-4.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:17:03.178078', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
 INFO:gensim.utils:not storing attribute vectors
 INFO:gensim.utils:not storing attribute buckets_word
 INFO:gensim.utils:not storing attribute cum_table
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/FastText-2-4.gensim
+INFO:gensim.utils:saved ./hw2/models/FastText-2-4.gensim
 INFO:gensim.utils:FastText lifecycle event {'params': 'FastText<vocab=0, vector_size=64, alpha=0.025>', 'datetime': '2026-10-24T14:17:03.649924', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'created'}
 INFO:gensim.models.word2vec:collecting all words and their counts
 INFO:gensim.models.word2vec:PROGRESS: at sentence #0, processed 0 words, keeping 0 word types
@@ -118,8 +118,8 @@ INFO:gensim.models.word2vec:EPOCH 3: training on 625843 raw words (523141 effect
 INFO:gensim.models.word2vec:EPOCH 4 - PROGRESS: at 73.10% examples, 357974 words/s, in_qsize 1, out_qsize 0
 INFO:gensim.models.word2vec:EPOCH 4: training on 625843 raw words (522966 effective words) took 1.5s, 356217 effective words/s
 INFO:gensim.utils:FastText lifecycle event {'msg': 'training on 3129215 raw words (2615160 effective words) took 7.4s, 354676 effective words/s', 'datetime': '2026-10-24T14:17:11.233959', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'train'}
-INFO:gensim.utils:FastText lifecycle event {'fname_or_handle': '/Users/henry/Desktop/study/rw/大语言模型/hw2/models/FastText-3-6.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:17:11.287078', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
+INFO:gensim.utils:FastText lifecycle event {'fname_or_handle': './hw2/models/FastText-3-6.gensim', 'separately': 'None', 'sep_limit': 10485760, 'ignore': frozenset(), 'datetime': '2026-10-24T14:17:11.287078', 'gensim': '4.4.0', 'python': '3.13.11 | packaged by Anaconda, Inc. | (main, Dec 10 2025, 21:21:08) [Clang 20.1.8 ]', 'platform': 'macOS-26.6.2-arm64-arm-64bit-Mach-O', 'event': 'saving'}
 INFO:gensim.utils:not storing attribute vectors
 INFO:gensim.utils:not storing attribute buckets_word
 INFO:gensim.utils:not storing attribute cum_table
-INFO:gensim.utils:saved /Users/henry/Desktop/study/rw/大语言模型/hw2/models/FastText-3-6.gensim
+INFO:gensim.utils:saved ./hw2/models/FastText-3-6.gensim

@@ -7,16 +7,21 @@
 - [2022–2026 年技术演进图](timeline.svg)
 - [课程项目 GitHub](https://github.com/0001Henry/LLM-P)
 
-## 远端目录
+## 工作目录
 
-所有运行资产均在 `ssh H20` 的 `/ve-remi-dmz-dmz-sh-nas01/data/hyr/project/llm-hw/`。`code/` 是本目录的脚本，`models/` 下有原模型及共同 SFT 权重，`data/` 有原始 GSM8K 和固定划分，`sources/` 有依赖锁、下载校验值与三框架源码，`runs/` 有检查点、评测输出和 GRPO 轨迹，`logs/` 保存命令与耗时。权重、原数据和虚拟环境不加入 Git。
+复现时另建一个工作目录。`code/` 放本目录的脚本，`models/` 放原模型和共同 SFT 权重，`data/` 放 GSM8K 数据和固定划分，`sources/` 记录下载来源，`runs/` 保存检查点、评测输出和 GRPO 轨迹，`logs/` 保存命令与耗时。权重、原数据和虚拟环境不加入 Git。
 
 ## 复现顺序
 
-在远端目录中准备 Python 3.10 虚拟环境。如系统没有 `pip`，先在目录内下载官方 `get-pip.py`，用 `python3 -m venv --without-pip .venv` 创建环境，再通过 `.venv/bin/python tools/get-pip.py` 安装 pip。H20 的驱动为 535.161.08，本次使用 PyTorch 2.7.1 的 CUDA 11.8 wheel；不必装 vLLM、Ray 或重装系统 CUDA。
+从本作业的源码目录开始。可通过 `WORK_DIR` 指定存储空间充足的工作目录。实验使用 Python 3.10、PyTorch 2.7.1 的 CUDA 11.8 wheel 和一张 NVIDIA H20，不需要 vLLM 或 Ray。
 
 ```bash
-cd /ve-remi-dmz-dmz-sh-nas01/data/hyr/project/llm-hw
+work_dir=${WORK_DIR:-../page226-work}
+mkdir -p "$work_dir/code/results"
+cp ./*.py ./*.sh requirements.txt "$work_dir/code/"
+cp results/downloads.json "$work_dir/code/results/"
+cd "$work_dir"
+python3 -m venv .venv
 mkdir -p cache/pip cache/tmp
 export PIP_CACHE_DIR="$PWD/cache/pip" TMPDIR="$PWD/cache/tmp"
 .venv/bin/pip install -i https://pypi.tuna.tsinghua.edu.cn/simple sympy==1.14.0
@@ -27,9 +32,10 @@ python3 code/math_data.py "$PWD/data"
 python3 -m unittest discover -s code -v
 ```
 
-未提供 GPU 编号时脚本选择物理卡 1，使用前应自行确认该卡的负载，或通过 `CUDA_VISIBLE_DEVICES` 指定已授权的空闲卡。`warm`、`sft`、`grpo` 的输出目录存在时会拒绝覆盖；需复跑请先将旧结果归档，不要随意删除。`smoke` 只跑两步用于兼容性检查，不计入正式结果。
+示例使用编号为 0 的 GPU，可通过 `CUDA_VISIBLE_DEVICES` 选择其他可用卡。`warm`、`sft`、`grpo` 的输出目录存在时会拒绝覆盖；需复跑请先将旧结果归档。`smoke` 只跑两步用于兼容性检查，不计入正式结果。
 
 ```bash
+export CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES:-0}
 bash code/train.sh "$PWD" warm
 bash code/train.sh "$PWD" merge
 bash code/train.sh "$PWD" smoke
@@ -43,7 +49,7 @@ bash code/eval_all.sh "$PWD"
 
 随报告提供 [实测汇总](results/summary.json)、[下载校验值](results/downloads.json) 和 [依赖锁](results/requirements-lock.txt)。实验参照 [ms-swift 的 GSM8K 示例](https://github.com/modelscope/ms-swift/blob/104048e374b954b4df6961f83f77392031f38fb0/examples/train/grpo/internal/qlora.sh) 选择数学任务，实际运行用本目录的 BF16 LoRA、数据划分和数值奖励，并非直接复用其 QLoRA 配置。
 
-[运行记录归档](results/run-evidence.tar.gz) 包含训练命令、配置、逐步损失、GRPO 采样日志和四组逐题评测。它不含权重。在本目录可用标准 Python 单独重算汇总，无需 GPU：
+[运行记录归档](results/run-evidence.tar.gz) 包含训练命令、配置、逐步损失、GRPO 采样日志和四组逐题评测。归档中的 `${PROJECT_DIR}` 表示运行目录；权重和本机文件所有者信息不打包。回到作业源码目录后，可用标准 Python 重算汇总，无需 GPU：
 
 ```bash
 scratch=$(mktemp -d)
@@ -61,3 +67,4 @@ diff -u results/summary.json "$scratch/summary.json"
 | `train.sh` / `run_timed.py` | 运行预热、合并和两条训练分支；记录耗时 |
 | `evaluate.py` / `eval_all.sh` | 固定解码设定，保存每道题的生成和判分 |
 | `summarize.py` | 同题比较、重算优势和输出汇总 |
+| `export_evidence.py` | 导出运行记录，用占位符替代工作目录 |

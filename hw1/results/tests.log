@@ -7,7 +7,7 @@ test_split_stable (test_hw1.PreparationTests.test_split_stable) ... ok
 test_greedy (test_hw1.SamplingTests.test_greedy) ... ok
 test_invalid_parameters (test_hw1.SamplingTests.test_invalid_parameters) ... ok
 test_model_reload_and_states (test_hw1.SamplingTests.test_model_reload_and_states) ... Loading the LM will be faster if you build a binary file.
-Reading /Users/henry/Desktop/study/rw/大语言模型/hw1/models/3gram.arpa
+Reading ./hw1/models/3gram.arpa
 ----5---10---15---20---25---30---35---40---45---50---55---60---65---70---75---80---85---90---95--100
 ****************************************************************************************************
 ok

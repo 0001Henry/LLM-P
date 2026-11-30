@@ -3,11 +3,11 @@ test_metadata_removed (test_hw2.DataTests.test_metadata_removed) ... ok
 test_real_split_integrity (test_hw2.DataTests.test_real_split_integrity) ... ok
 test_split_reproducible (test_hw2.DataTests.test_split_reproducible) ... ok
 test_tokenization (test_hw2.DataTests.test_tokenization) ... Building prefix dict from the default dictionary ...
-Loading model from cache /Users/henry/Desktop/study/rw/大语言模型/hw2/.cache/jieba.cache
+Loading model from cache ./hw2/.cache/jieba.cache
 Loading model cost 0.235 seconds.
 Prefix dict has been built successfully.
 Building prefix dict from the default dictionary ...
-Loading model from cache /Users/henry/Desktop/study/rw/大语言模型/hw2/.cache/jieba.cache
+Loading model from cache ./hw2/.cache/jieba.cache
 Loading model cost 0.237 seconds.
 Prefix dict has been built successfully.
 ok
