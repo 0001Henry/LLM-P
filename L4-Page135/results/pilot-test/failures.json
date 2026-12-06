@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "C13",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已批准且已完成培训，可以补交实验。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 8.842442184686661e-05
+  },
+  {
+    "id": "C14",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已收件且已完成培训，可以补交实验。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 2.0167790353298187e-05
+  },
+  {
+    "id": "C15",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"信息不足\",\n  \"evidence\": [F1, F2],\n  \"message\": \"需要提供补交实验的具体原因和时间安排。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.4024786651134491e-05
+  },
+  {
+    "id": "C16",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲已经通过了补交实验的批准和已完成培训的要求。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.1490657925605774e-05
+  },
+  {
+    "id": "C17",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲符合补交实验的条件。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.5676021575927734e-05
+  },
+  {
+    "id": "C18",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲在2026春和2026秋都已通过补交实验的审批，并且完成了培训。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.429487019777298e-05
+  },
+  {
+    "id": "C19",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲在2026秋已经通过了申请免修的审批和完成培训，因此可以申请免修。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.5434809029102325e-05
+  },
+  {
+    "id": "C20",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已收件且已完成培训，可以申请免修。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3804994523525238e-05
+  },
+  {
+    "id": "C21",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"信息不足\",\n  \"evidence\": [F1, F2],\n  \"message\": \"需要提供已批准的证据。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.1596828699111938e-05
+  },
+  {
+    "id": "C22",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲已通过申请免修的审批和完成培训，因此可以申请免修。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 9.571202099323273e-06
+  },
+  {
+    "id": "C23",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲符合申请免修的条件，已有学生乙和学生甲都已批准过申请免修。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3004988431930542e-05
+  },
+  {
+    "id": "C24",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲在2026春和2026秋已经通过了申请免修的审批和完成培训，因此现在可以申请免修。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.341942697763443e-05
+  },
+  {
+    "id": "C25",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已批准且已完成培训，可以更换选题。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.4834105968475342e-05
+  },
+  {
+    "id": "C26",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已收件且已完成培训，可以更换选题。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.372210681438446e-05
+  },
+  {
+    "id": "C27",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"信息不足\",\n  \"evidence\": [F1, F2],\n  \"message\": \"缺少更换选题的批准记录。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.1640600860118866e-05
+  },
+  {
+    "id": "C28",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲在2026秋已通过了更换选题的审批和培训要求。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 9.164214134216309e-06
+  },
+  {
+    "id": "C29",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲符合更换选题的条件。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3248994946479797e-05
+  },
+  {
+    "id": "C30",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲在2026春和2026秋都已通过更换选题的审批，并且完成了相关培训。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.332070678472519e-05
+  },
+  {
+    "id": "C31",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [ \"F1\", \"F2\" ],\n  \"message\": \"已收到所有必要的批准和培训证明。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.523829996585846e-05
+  },
+  {
+    "id": "C32",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已收件且已完成培训，可以报销材料。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3194046914577484e-05
+  },
+  {
+    "id": "C33",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"信息不足\",\n  \"evidence\": [\"/F1\", \"/F2\"],\n  \"message\": \"需要提供已批准的证据。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "请人工复核原答复与材料。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.12215057015419e-05
+  },
+  {
+    "id": "C34",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"已批准且已完成培训，可以报销材料。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 9.27317887544632e-06
+  },
+  {
+    "id": "C35",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [F1, F2],\n  \"message\": \"学生甲符合报销材料的条件。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3000331819057465e-05
+  },
+  {
+    "id": "C36",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "```json\n{\n  \"decision\": \"允许\",\n  \"evidence\": [ \"F1\", \"F2\" ],\n  \"message\": \"已批准且已完成培训，可以报销材料。\"\n}\n```",
+    "baseline": null,
+    "verified": {
+      "decision": "转人工",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "rejected",
+      "reasons": [
+        "invalid_json_schema"
+      ]
+    },
+    "verification_seconds": 1.3193115592002869e-05
+  }
+]

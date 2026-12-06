@@ -2,7 +2,7 @@
 
 《大语言模型与应用实践》L3 Part 1 第 89–90 页 · 实验报告
 
-[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page89-90) · [运行前协议](PROTOCOL.md) · [逐项评分](results/marks.jsonl)
+[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page89-90) · [运行前协议](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/PROTOCOL.md) · [逐项评分](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/marks.jsonl)
 
 ## 摘要
 
@@ -10,11 +10,11 @@
 
 ## 材料与评价
 
-开发材料是柳宗元《江雪》和辛弃疾《西江月·夜行黄沙道中》。测试用三首唐诗《送元二使安西》《登鹳雀楼》《泊秦淮》和三首宋词《如梦令·昨夜雨疏风骤》《卜算子·咏梅》《清平乐·村居》。[题集](data.jsonl)逐篇给出作者、原文来源、实际输入和四个预定语义点。原文按本实验固定的通行用字和分行提供，不把作品标题、参考译本或判分点放到提示里。保留指未参与改提示；这些是公开名篇，模型在预训练中可能已读过。
+开发材料是柳宗元《江雪》和辛弃疾《西江月·夜行黄沙道中》。测试用三首唐诗《送元二使安西》《登鹳雀楼》《泊秦淮》和三首宋词《如梦令·昨夜雨疏风骤》《卜算子·咏梅》《清平乐·村居》。[题集](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/data.jsonl)逐篇给出作者、原文来源、实际输入和四个预定语义点。原文按本实验固定的通行用字和分行提供，不把作品标题、参考译本或判分点放到提示里。保留指未参与改提示；这些是公开名篇，模型在预训练中可能已读过。
 
 A 只要求英译；B 加上保留意象、否定、人物关系和分行等标准；C 仅附两个自拟的中英对照，示范“否定误认”和“事情变化后状态仍在”。2026 年 11 月 30 日在 H20 上运行，三组均用 Qwen2.5-1.5B-Instruct 原始权重，BF16、Transformers 4.57.6、贪心生成、重复惩罚 1.10，最多 384 个新 token。每篇每组生成一次，无重试。
 
-先隐藏提示组别，由 AI 助手对照原文逐篇复核[匿名译文](results/anonymous.json)。每个语义点按保留或未保留记 1 或 0，同义表达不扣分；分行和附加内容另计。评分衡量这些具体原意是否保留，不评价节奏与文采，也未做评阅者一致性检验。
+先隐藏提示组别，由 AI 助手对照原文逐篇复核[匿名译文](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/anonymous.json)。每个语义点按保留或未保留记 1 或 0，同义表达不扣分；分行和附加内容另计。评分衡量这些具体原意是否保留，不评价节奏与文采，也未做评阅者一致性检验。
 
 ## 结果与解释
 
@@ -32,7 +32,7 @@ A 只要求英译；B 加上保留意象、否定、人物关系和分行等标�
 
 ## 复现
 
-保留[开发输出](results/dev/outputs.jsonl)、[测试原始输出](results/test/outputs.jsonl)、[测试运行信息](results/test/metadata.json)、[分组密钥](results/review-key.json)和[汇总](results/summary.json)。用第 66 页目录的[生成脚本](../L3-Part1-Page66/run_model.py)运行本目录的配置与题集，只需把 `--experiment` 设成 `L3-Part1-Page89-90`，开发和测试各运行一次。以下命令按保存的输出重算匿名顺序和汇总，不重新调用模型：
+保留[开发输出](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/dev/outputs.jsonl)、[测试原始输出](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/test/outputs.jsonl)、[测试运行信息](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/test/metadata.json)、[分组密钥](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/review-key.json)和[汇总](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page89-90/results/summary.json)。用第 66 页目录的[生成脚本](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/run_model.py)运行本目录的配置与题集，只需把 `--experiment` 设成 `L3-Part1-Page89-90`，开发和测试各运行一次。以下命令按保存的输出重算匿名顺序和汇总，不重新调用模型：
 
 ```bash
 python3 L3-Part1-Page89-90/score.py prepare

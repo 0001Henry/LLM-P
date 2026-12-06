@@ -39,7 +39,9 @@ GRPO 日志有 {trace['groups']} 组、{trace['completions']} 份回答，其中
     if example:
         rs = ', '.join(f"{i['reward']:.0f}" for i in example['samples'])
         advs = ', '.join(f"{i['logged_advantage']:.4f}" for i in example['samples'])
-        result += f'\n例如，第 {example["step"]} 步有一题的四个奖励为 `[{rs}]`，日志优势为 `[{advs}]`。完整提示、回答与复算值见 [实测汇总](results/summary.json)。\n'
+        result += (f'\n例如，第 {example["step"]} 步有一题的四个奖励为 `[{rs}]`，日志优势为 `[{advs}]`。'
+                   '完整提示、回答与复算值见 [实测汇总]'
+                   '(https://github.com/0001Henry/LLM-P/blob/main/L3-Part2-Page226/results/summary.json)。\n')
     group_counts = {float(k): v for k, v in trace['group_correct_counts'].items()}
     all_right, all_wrong = group_counts.get(4, 0), group_counts.get(0, 0)
     changed = from_warm['only_warm'] + from_warm['only_grpo']

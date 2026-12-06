@@ -1,0 +1,62 @@
+{
+  "direct": {
+    "n": 12,
+    "passed": 4,
+    "calls": 12,
+    "input_tokens": 1580,
+    "output_tokens": 621,
+    "generation_seconds": 5.92563895508647,
+    "hit_limit": 0
+  },
+  "decompose": {
+    "n": 12,
+    "passed": 4,
+    "calls": 12,
+    "input_tokens": 1796,
+    "output_tokens": 617,
+    "generation_seconds": 3.7355203116312623,
+    "hit_limit": 0
+  },
+  "aggregate": {
+    "n": 12,
+    "passed": 3,
+    "calls": 48,
+    "input_tokens": 6320,
+    "output_tokens": 2377,
+    "generation_seconds": 11.345539599657059,
+    "hit_limit": 0
+  },
+  "verify": {
+    "n": 12,
+    "passed": 5,
+    "calls": 48,
+    "input_tokens": 6320,
+    "output_tokens": 2377,
+    "generation_seconds": 11.345539599657059,
+    "hit_limit": 0
+  },
+  "missing": {
+    "n": 12,
+    "passed": 1,
+    "calls": 12,
+    "input_tokens": 1425,
+    "output_tokens": 386,
+    "generation_seconds": 2.5265215607360005,
+    "hit_limit": 0
+  },
+  "retrieved": {
+    "n": 12,
+    "passed": 3,
+    "calls": 24,
+    "input_tokens": 3558,
+    "output_tokens": 861,
+    "generation_seconds": 5.921427861787379,
+    "hit_limit": 0
+  },
+  "pool": {
+    "k": 4,
+    "covered": 7,
+    "n": 12,
+    "selection_seconds": 0.005728794261813164
+  }
+}

@@ -1,0 +1,193 @@
+[
+  {
+    "id": "T02",
+    "stage": "direct",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "ISO和IEC在标准化领域维护术语数据库的地址如下：",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "direct",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T01",
+    "stage": "decompose",
+    "source": "authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "output": "术语表：{\"authorized\": \"获授权\"} 英文：authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "reference": "获授权法律笔译员 authorized legal translator 获得法院或政府机构授权（3.2.7）的法律笔译员（3.3.24）。",
+    "errors": [
+      "semantic:法院",
+      "semantic:政府",
+      "semantic:法律.*(笔译|翻译)"
+    ],
+    "known_error": "法院或政府机构给予的是授权 定义使用 has been granted authorization，明确是已获授权。现译“资质认证”继续将授权关系误读为资格认证；与3.3.24已有资格条件的定义也没有形成应有区别。"
+  },
+  {
+    "id": "T02",
+    "stage": "decompose",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "术语表：{}\n英文：ISO和IEC在标准化领域维护术语数据库，地址如下：",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "decompose",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未注明日期的引用，应适用引用文件的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T04",
+    "stage": "decompose",
+    "source": "NOTE 1 The <usg> element is introduced later in this document.",
+    "output": "术语表：{}\n\n英文：NOTE 1 The <usg> element is introduced later in this document.\n\n注：术语表：{}",
+    "reference": "注1：<usg> 元素将在本文件后文中介绍。",
+    "errors": [
+      "semantic:后文|后面|稍后|随后"
+    ],
+    "known_error": "英文注1明确介绍 <usg>；中文遗漏元素名称，成为无指称的“元素”。"
+  },
+  {
+    "id": "T01",
+    "stage": "aggregate",
+    "source": "authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "output": "获授权的合法翻译人（3.3.24），由法院或政府部门授予授权（3.2.7）的合法翻译人。",
+    "reference": "获授权法律笔译员 authorized legal translator 获得法院或政府机构授权（3.2.7）的法律笔译员（3.3.24）。",
+    "errors": [
+      "semantic:法律.*(笔译|翻译)"
+    ],
+    "known_error": "法院或政府机构给予的是授权 定义使用 has been granted authorization，明确是已获授权。现译“资质认证”继续将授权关系误读为资格认证；与3.3.24已有资格条件的定义也没有形成应有区别。"
+  },
+  {
+    "id": "T02",
+    "stage": "aggregate",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "ISO 和 IEC 在标准制定过程中维护术语数据库的地址如下：",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于",
+      "semantic:标准化"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "aggregate",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未标注日期的引用，应适用被引用文档的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T01",
+    "stage": "verify",
+    "source": "authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "output": "获授权的合法翻译人（3.3.24），由法院或政府部门授予授权（3.2.7）的合法翻译人。",
+    "reference": "获授权法律笔译员 authorized legal translator 获得法院或政府机构授权（3.2.7）的法律笔译员（3.3.24）。",
+    "errors": [
+      "semantic:法律.*(笔译|翻译)"
+    ],
+    "known_error": "法院或政府机构给予的是授权 定义使用 has been granted authorization，明确是已获授权。现译“资质认证”继续将授权关系误读为资格认证；与3.3.24已有资格条件的定义也没有形成应有区别。"
+  },
+  {
+    "id": "T02",
+    "stage": "verify",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "ISO 和 IEC 在标准制定过程中维护术语数据库的地址如下：",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于",
+      "semantic:标准化"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "verify",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未标注日期的引用，应适用被引用文档的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T02",
+    "stage": "missing",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "ISO和IEC在标准化过程中维护术语数据库，地址如下：",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "missing",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T02",
+    "stage": "retrieved",
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "output": "ISO和IEC在标准化过程中维护术语数据库，地址如下：\n术语表：{}",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "errors": [
+      "semantic:供|用于"
+    ],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "stage": "retrieved",
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "output": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "errors": [
+      "semantic:不.*(日期|注明)"
+    ],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T04",
+    "stage": "retrieved",
+    "source": "NOTE 1 The <usg> element is introduced later in this document.",
+    "output": "在本文件中，稍后出现的是<usg>元素。",
+    "reference": "注1：<usg> 元素将在本文件后文中介绍。",
+    "errors": [
+      "marker:1"
+    ],
+    "known_error": "英文注1明确介绍 <usg>；中文遗漏元素名称，成为无指称的“元素”。"
+  }
+]

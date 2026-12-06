@@ -1,0 +1,21 @@
+{
+  "model": "Qwen2.5-7B-Instruct",
+  "model_config_sha256": "7463bb0ea78315365e6c6b74de4e73bbcc8359dfb0c5a737584e077d42c0b03c",
+  "torch": "2.7.1+cu118",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA H20",
+  "dtype": "bfloat16",
+  "files": {
+    "acceptance.py": "f8afa4a9d1fa7ceec22bdb9b61a2c48beb1712c5b0e8b7ded5c69b40be7f7fcd",
+    "acceptance.json": "70a1b3e2b3b3d4410e831fb5ed80fab20193c0bd0ca7d4694395f6cd87e38ded",
+    "assistant.py": "1d2d267b53158963a6e098c812b7c3e3c1347b52996b1e41c3d3148bf0d59d14",
+    "PROTOCOL.md": "b348470decb6310e49f160fe49f164ff9c5a8fd2ddfa7587f0f8dc5323dd262b",
+    "runtime.py": "38bbc7620490b75b9504b8093f89c36e9faf06a7fda927bc708825e857d402ff"
+  },
+  "load_seconds": 4.818,
+  "batch": 8,
+  "max_new_tokens": 384,
+  "repetition_penalty": 1.05,
+  "seed": 130135,
+  "external_api_charge": 0
+}

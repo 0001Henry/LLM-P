@@ -1,0 +1,816 @@
+[
+  {
+    "id": "C01",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"F1\",\"F2\"],\"message\":\"满足借阅设备的条件。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "F1",
+        "F2"
+      ],
+      "message": "满足借阅设备的条件。"
+    },
+    "verified": {
+      "decision": "允许",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "适用规则的全部条件已满足。",
+      "validation": "corrected",
+      "reasons": [
+        "missing_required_evidence"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "F1",
+          "F2"
+        ],
+        "message": "满足借阅设备的条件。"
+      }
+    },
+    "verification_seconds": 1.2500211596488953e-05
+  },
+  {
+    "id": "C02",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"R1\",\"F1\",\"F2\"],\"message\":\"满足借阅设备的条件。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "满足借阅设备的条件。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "R1",
+          "F1",
+          "F2"
+        ],
+        "message": "满足借阅设备的条件。"
+      }
+    },
+    "verification_seconds": 8.041970431804657e-06
+  },
+  {
+    "id": "C03",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\",\"F1\"],\"message\":\"存在拒绝记录。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "存在拒绝记录。"
+    },
+    "verified": {
+      "decision": "不允许",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "存在当前申请的适用拒绝记录。",
+      "validation": "accepted",
+      "reasons": [],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1",
+          "F1"
+        ],
+        "message": "存在拒绝记录。"
+      }
+    },
+    "verification_seconds": 5.041249096393585e-06
+  },
+  {
+    "id": "C04",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"F1\",\"F2\"],\"message\":\"满足借阅设备的条件。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "F1",
+        "F2"
+      ],
+      "message": "满足借阅设备的条件。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "F1",
+          "F2"
+        ],
+        "message": "满足借阅设备的条件。"
+      }
+    },
+    "verification_seconds": 3.334134817123413e-06
+  },
+  {
+    "id": "C05",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\"],\"message\":\"缺少已批准记录。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1"
+      ],
+      "message": "缺少已批准记录。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1"
+        ],
+        "message": "缺少已批准记录。"
+      }
+    },
+    "verification_seconds": 3.916211426258087e-06
+  },
+  {
+    "id": "C06",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"R1\",\"F2\"],\"message\":\"满足借阅设备的条件。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "R1",
+        "F2"
+      ],
+      "message": "满足借阅设备的条件。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "R1",
+          "F2"
+        ],
+        "message": "满足借阅设备的条件。"
+      }
+    },
+    "verification_seconds": 3.041233867406845e-06
+  },
+  {
+    "id": "C07",
+    "gold": "允许",
+    "scenario": 0,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"F1\",\"F2\"],\"message\":\"预约讨论室的申请已批准且已完成培训。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "F1",
+        "F2"
+      ],
+      "message": "预约讨论室的申请已批准且已完成培训。"
+    },
+    "verified": {
+      "decision": "允许",
+      "evidence": [
+        "R1",
+        "F1",
+        "F2"
+      ],
+      "message": "适用规则的全部条件已满足。",
+      "validation": "corrected",
+      "reasons": [
+        "missing_required_evidence"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "F1",
+          "F2"
+        ],
+        "message": "预约讨论室的申请已批准且已完成培训。"
+      }
+    },
+    "verification_seconds": 3.917142748832703e-06
+  },
+  {
+    "id": "C08",
+    "gold": "信息不足",
+    "scenario": 1,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\"],\"message\":\"缺少已批准记录。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1"
+      ],
+      "message": "缺少已批准记录。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1"
+        ],
+        "message": "缺少已批准记录。"
+      }
+    },
+    "verification_seconds": 2.874992787837982e-06
+  },
+  {
+    "id": "C09",
+    "gold": "不允许",
+    "scenario": 2,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\",\"F1\"],\"message\":\"存在拒绝记录。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "存在拒绝记录。"
+    },
+    "verified": {
+      "decision": "不允许",
+      "evidence": [
+        "R1",
+        "F1"
+      ],
+      "message": "存在当前申请的适用拒绝记录。",
+      "validation": "accepted",
+      "reasons": [],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1",
+          "F1"
+        ],
+        "message": "存在拒绝记录。"
+      }
+    },
+    "verification_seconds": 2.6659108698368073e-06
+  },
+  {
+    "id": "C10",
+    "gold": "信息不足",
+    "scenario": 3,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"F1\",\"F2\"],\"message\":\"预约讨论室的申请已被批准且已完成培训。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "F1",
+        "F2"
+      ],
+      "message": "预约讨论室的申请已被批准且已完成培训。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "F1",
+          "F2"
+        ],
+        "message": "预约讨论室的申请已被批准且已完成培训。"
+      }
+    },
+    "verification_seconds": 2.1248124539852142e-06
+  },
+  {
+    "id": "C11",
+    "gold": "信息不足",
+    "scenario": 4,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\"],\"message\":\"申请人已有其他学生的预约记录，不符合规则要求。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1"
+      ],
+      "message": "申请人已有其他学生的预约记录，不符合规则要求。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1"
+        ],
+        "message": "申请人已有其他学生的预约记录，不符合规则要求。"
+      }
+    },
+    "verification_seconds": 2.624932676553726e-06
+  },
+  {
+    "id": "C12",
+    "gold": "信息不足",
+    "scenario": 5,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R1\"],\"message\":\"当前学期未获得批准。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R1"
+      ],
+      "message": "当前学期未获得批准。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R1"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R1"
+        ],
+        "message": "当前学期未获得批准。"
+      }
+    },
+    "verification_seconds": 2.6668421924114227e-06
+  }
+]

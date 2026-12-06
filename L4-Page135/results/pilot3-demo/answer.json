@@ -1,0 +1,11 @@
+{
+  "decision": "转人工",
+  "evidence": [
+    "R1"
+  ],
+  "message": "请补充当前申请人的已批准记录。",
+  "validation": "rejected",
+  "reasons": [
+    "unsupported_decision"
+  ]
+}

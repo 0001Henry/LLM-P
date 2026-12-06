@@ -2,7 +2,7 @@
 
 《大语言模型与应用实践》L3 Part 1 第 66 页 · 研究练习
 
-[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page66) · [运行前协议](PROTOCOL.md) · [逐题结果](results/summary.json)
+[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page66) · [运行前协议](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/PROTOCOL.md) · [逐题结果](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/results/summary.json)
 
 ## 摘要
 
@@ -10,7 +10,7 @@
 
 ## 实验设计
 
-使用合成的中文规则，任务是判断申请“允许”“不允许”还是“信息不足”。开发集 6 题，用于观察实际失败和确认流程；测试集 24 题，包含 6 道简单题、18 道涉及否定、例外、期限或未知事实的复杂题。两组按关系模板分开，不把同一模板换个人名后放进测试。标准答案、三组提示和评价判据在首次运行前写入[协议](PROTOCOL.md)和[题集](data.jsonl)，文件哈希保存在运行元数据里。
+使用合成的中文规则，任务是判断申请“允许”“不允许”还是“信息不足”。开发集 6 题，用于观察实际失败和确认流程；测试集 24 题，包含 6 道简单题、18 道涉及否定、例外、期限或未知事实的复杂题。两组按关系模板分开，不把同一模板换个人名后放进测试。标准答案、三组提示和评价判据在首次运行前写入[协议](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/PROTOCOL.md)和[题集](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/data.jsonl)，文件哈希保存在运行元数据里。
 
 三组共用模型、输入材料和最后一行的输出要求。A 直接判定，B 先列条件、未知项和例外，C 只抄材料标题和一句原文。B 和 C 的提示长度接近，C 不指引模型推理。预先约定：B 必须在复杂题上比另外两组各多答对至少两道，且不损害简单题，才支持“分步本身有效”。
 
@@ -32,7 +32,7 @@
 
 ## 复现
 
-模型输出与成本：[开发集](results/dev/outputs.jsonl)、[测试集](results/test/outputs.jsonl)、[测试配置](results/test/metadata.json)。计时是 GPU 批次生成时间，不含加载和评分；输入 token 不计 padding，输出包含实际终止标记。题集是教学自拟材料，不调用外部 API。
+模型输出与成本：[开发集](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/results/dev/outputs.jsonl)、[测试集](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/results/test/outputs.jsonl)、[测试配置](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page66/results/test/metadata.json)。计时是 GPU 批次生成时间，不含加载和评分；输入 token 不计 padding，输出包含实际终止标记。题集是教学自拟材料，不调用外部 API。
 
 ```bash
 # 从仓库根目录运行；model 改成机器上实际的权重目录

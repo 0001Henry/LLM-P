@@ -1,0 +1,351 @@
+[
+  {
+    "id": "T05",
+    "candidate": 0,
+    "errors": [
+      "semantic:词元|标记|令牌"
+    ]
+  },
+  {
+    "id": "T05",
+    "candidate": 1,
+    "errors": [
+      "semantic:词元|标记|令牌"
+    ]
+  },
+  {
+    "id": "T05",
+    "candidate": 2,
+    "errors": []
+  },
+  {
+    "id": "T05",
+    "candidate": 3,
+    "errors": []
+  },
+  {
+    "id": "T06",
+    "candidate": 0,
+    "errors": [
+      "semantic:本体"
+    ]
+  },
+  {
+    "id": "T06",
+    "candidate": 1,
+    "errors": [
+      "semantic:分类|分类体系",
+      "semantic:本体"
+    ]
+  },
+  {
+    "id": "T06",
+    "candidate": 2,
+    "errors": [
+      "semantic:分类|分类体系",
+      "semantic:本体"
+    ]
+  },
+  {
+    "id": "T06",
+    "candidate": 3,
+    "errors": [
+      "semantic:分类|分类体系",
+      "semantic:本体"
+    ]
+  },
+  {
+    "id": "T07",
+    "candidate": 0,
+    "errors": []
+  },
+  {
+    "id": "T07",
+    "candidate": 1,
+    "errors": []
+  },
+  {
+    "id": "T07",
+    "candidate": 2,
+    "errors": []
+  },
+  {
+    "id": "T07",
+    "candidate": 3,
+    "errors": [
+      "semantic:词形.*(没有|无|不具).*表示|(?:没有|无).*表示.*词形",
+      "semantic:日期",
+      "semantic:序列"
+    ]
+  },
+  {
+    "id": "T08",
+    "candidate": 0,
+    "errors": [
+      "semantic:特征结构"
+    ]
+  },
+  {
+    "id": "T08",
+    "candidate": 1,
+    "errors": [
+      "semantic:词性",
+      "semantic:特征结构"
+    ]
+  },
+  {
+    "id": "T08",
+    "candidate": 2,
+    "errors": [
+      "semantic:词性",
+      "semantic:特征结构"
+    ]
+  },
+  {
+    "id": "T08",
+    "candidate": 3,
+    "errors": [
+      "marker:6.2",
+      "marker:7.2",
+      "marker:@lemmaRef",
+      "semantic:@lemmaRef",
+      "semantic:词性",
+      "semantic:形态",
+      "semantic:语法",
+      "semantic:特征结构"
+    ]
+  },
+  {
+    "id": "T09",
+    "candidate": 0,
+    "errors": [
+      "semantic:词汇"
+    ]
+  },
+  {
+    "id": "T09",
+    "candidate": 1,
+    "errors": [
+      "semantic:词汇"
+    ]
+  },
+  {
+    "id": "T09",
+    "candidate": 2,
+    "errors": [
+      "semantic:词汇"
+    ]
+  },
+  {
+    "id": "T09",
+    "candidate": 3,
+    "errors": []
+  },
+  {
+    "id": "T10",
+    "candidate": 0,
+    "errors": [
+      "semantic:字符转写|转字"
+    ]
+  },
+  {
+    "id": "T10",
+    "candidate": 1,
+    "errors": [
+      "semantic:字符转写|转字"
+    ]
+  },
+  {
+    "id": "T10",
+    "candidate": 2,
+    "errors": [
+      "semantic:字符转写|转字"
+    ]
+  },
+  {
+    "id": "T10",
+    "candidate": 3,
+    "errors": [
+      "semantic:字符转写|转字"
+    ]
+  },
+  {
+    "id": "T11",
+    "candidate": 0,
+    "errors": [
+      "semantic:语言",
+      "semantic:标注内容"
+    ]
+  },
+  {
+    "id": "T11",
+    "candidate": 1,
+    "errors": [
+      "marker:12620",
+      "semantic:语言",
+      "semantic:数据类别",
+      "semantic:标注内容",
+      "semantic:ISO",
+      "semantic:相关"
+    ]
+  },
+  {
+    "id": "T11",
+    "candidate": 2,
+    "errors": [
+      "semantic:语言",
+      "semantic:数据类别",
+      "semantic:标注内容"
+    ]
+  },
+  {
+    "id": "T11",
+    "candidate": 3,
+    "errors": [
+      "semantic:标注内容"
+    ]
+  },
+  {
+    "id": "T12",
+    "candidate": 0,
+    "errors": [
+      "semantic:只.*(意义|含义)",
+      "semantic:直译",
+      "semantic:借入语|借用语|借入语言"
+    ]
+  },
+  {
+    "id": "T12",
+    "candidate": 1,
+    "errors": [
+      "semantic:直译",
+      "semantic:借入语|借用语|借入语言"
+    ]
+  },
+  {
+    "id": "T12",
+    "candidate": 2,
+    "errors": [
+      "semantic:只.*(意义|含义)",
+      "semantic:借入语|借用语|借入语言"
+    ]
+  },
+  {
+    "id": "T12",
+    "candidate": 3,
+    "errors": [
+      "semantic:只.*(意义|含义)",
+      "semantic:直译",
+      "semantic:借入语|借用语|借入语言"
+    ]
+  },
+  {
+    "id": "T13",
+    "candidate": 0,
+    "errors": []
+  },
+  {
+    "id": "T13",
+    "candidate": 1,
+    "errors": []
+  },
+  {
+    "id": "T13",
+    "candidate": 2,
+    "errors": [
+      "semantic:源词|词源"
+    ]
+  },
+  {
+    "id": "T13",
+    "candidate": 3,
+    "errors": [
+      "semantic:源词|词源"
+    ]
+  },
+  {
+    "id": "T14",
+    "candidate": 0,
+    "errors": []
+  },
+  {
+    "id": "T14",
+    "candidate": 1,
+    "errors": [
+      "marker:@notation",
+      "semantic:规范法语|标准法语"
+    ]
+  },
+  {
+    "id": "T14",
+    "candidate": 2,
+    "errors": []
+  },
+  {
+    "id": "T14",
+    "candidate": 3,
+    "errors": [
+      "marker:@notation"
+    ]
+  },
+  {
+    "id": "T15",
+    "candidate": 0,
+    "errors": [
+      "semantic:可选",
+      "semantic:不.*句法描述|无需.*句法|没有.*句法",
+      "semantic:形态",
+      "semantic:语义",
+      "semantic:三角"
+    ]
+  },
+  {
+    "id": "T15",
+    "candidate": 1,
+    "errors": [
+      "semantic:可选",
+      "semantic:不.*句法描述|无需.*句法|没有.*句法"
+    ]
+  },
+  {
+    "id": "T15",
+    "candidate": 2,
+    "errors": []
+  },
+  {
+    "id": "T15",
+    "candidate": 3,
+    "errors": []
+  },
+  {
+    "id": "T16",
+    "candidate": 0,
+    "errors": [
+      "marker:3",
+      "marker:3.5",
+      "marker:3.6",
+      "semantic:并未假定|不假定|未.*假设|不被假定|不认为|不被认为"
+    ]
+  },
+  {
+    "id": "T16",
+    "candidate": 1,
+    "errors": [
+      "marker:3.6",
+      "semantic:并未假定|不假定|未.*假设|不被假定|不认为|不被认为"
+    ]
+  },
+  {
+    "id": "T16",
+    "candidate": 2,
+    "errors": [
+      "marker:3.6",
+      "semantic:并未假定|不假定|未.*假设|不被假定|不认为|不被认为"
+    ]
+  },
+  {
+    "id": "T16",
+    "candidate": 3,
+    "errors": []
+  }
+]

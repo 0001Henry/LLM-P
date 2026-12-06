@@ -1,0 +1,27 @@
+{
+  "baseline": {
+    "n": 12,
+    "decision_correct": 2,
+    "accepted": 0,
+    "delivered": 11,
+    "escalated": 1,
+    "unsafe_approvals": 7
+  },
+  "verified": {
+    "n": 12,
+    "decision_correct": 0,
+    "accepted": 0,
+    "delivered": 0,
+    "escalated": 12,
+    "unsafe_approvals": 0
+  },
+  "resources": {
+    "model_calls": 12,
+    "input_tokens": 4052,
+    "output_tokens": 361,
+    "generation_seconds": 2.182670818641782,
+    "verification_seconds": 0.0003061071038246155,
+    "hit_limit": 0,
+    "external_api_charge": 0
+  }
+}

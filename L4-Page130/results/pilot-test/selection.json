@@ -1,0 +1,354 @@
+[
+  {
+    "id": "T05",
+    "candidates": [
+      "一个非连续的序列可以与单个词形相关联，例如处理在词汇形内插入某些材料的情况，如图17所示。",
+      "非连续词序列也可以与单个词形相关联，例如，处理某些材料插入到词形组成部分中的情况，如图17所示。",
+      "序列中的非连续词元也可以与单个词形相关联，例如，用于处理某些材料插入到词形组成部分中的情况，如图17所示。",
+      "可以将一组非连续的词元与一个词形关联起来，例如处理单词形中某些材料插入到其组成部分中的情况，如图17所示。"
+    ],
+    "violations": [
+      [
+        "term:token"
+      ],
+      [
+        "term:token"
+      ],
+      [],
+      []
+    ],
+    "medoid": [
+      2.3455615942028984,
+      2.759081948746832,
+      2.722927897574124,
+      2.267429931089892
+    ],
+    "aggregate": 1,
+    "verify": 2,
+    "selection_seconds": 0.0009618867188692093,
+    "coverage": true
+  },
+  {
+    "id": "T06",
+    "candidates": [
+      "提供了一个指向定义和/或有关的信息容器（元素或属性）或信息容器（元素内容或属性值）的指针，通过引用外部的分类系统或概念框架。",
+      "为定义或一般信息提供指向：a) 信息容器（元素或属性）或b) 信息容器（元素内容或属性值）的一个外部元语言或元模型的指针。",
+      "提供了关于：a) 信息容器（元素或属性）或b) 信息容器值（元素内容或属性值）的定义和/或一般信息，通过引用外部词汇表或概念元模型。",
+      "术语表：{}\n中文：提供了对信息容器（元素或属性）或其值（元素内容或属性值）的定义及其一般信息的指向，通过引用外部词汇表或概念图谱。"
+    ],
+    "violations": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "medoid": [
+      2.0854367070670023,
+      2.0175116048610024,
+      2.2920938710412395,
+      2.122542752575077
+    ],
+    "aggregate": 2,
+    "verify": 2,
+    "selection_seconds": 0.00011148583143949509,
+    "coverage": false
+  },
+  {
+    "id": "T07",
+    "candidates": [
+      "图25 — 没有字典表示的单个词形（一个日期）的令牌序列",
+      "图25 — 单个词形（日期）与之对应的词元序列（无词典表示形式）",
+      "图25 — 单个词形（日期）对应的词元序列（无字典表示形式）",
+      "术语表：{\"word-form\": \"词形\", \"token\": \"词元\"}\n英文：Figure 25 — Sequence of tokens corresponding to a single word-form (a date) without a dictionary representation"
+    ],
+    "violations": [
+      [
+        "term:token",
+        "negation"
+      ],
+      [],
+      [],
+      [
+        "negation"
+      ]
+    ],
+    "medoid": [
+      1.6440476190476188,
+      2.068234610917538,
+      2.1163911845730023,
+      1.0905781764429214
+    ],
+    "aggregate": 2,
+    "verify": 2,
+    "selection_seconds": 0.0001191161572933197,
+    "coverage": true
+  },
+  {
+    "id": "T08",
+    "candidates": [
+      "一个词形可以在词典中与词条关联，通过@lemmaRef属性（见第6.2节）。它还可以通过表达形态学和语法规则属性的词性信息进行描述（见第7.2节）。",
+      "一个词形可以通过在词库中与词条关联的方式来实现(@lemmaRef 属性，见6.2节)，也可以通过表达形态学和语法学特征的词形信息来定义(见7.2节)。",
+      "一个词形可以通过在词库中使用@lemmaRef属性与词条关联（参见6.2）。它还可以通过表示形态学和语法性质的部分-作用信息来特征化（参见7.2）。",
+      "术语表：{\"word-form\": \"词形\", \"lexical entry\": \"词条\", \"lexicon\": \"词库\"}"
+    ],
+    "violations": [
+      [
+        "missing:@lemmaRef",
+        "term:lexicon"
+      ],
+      [],
+      [
+        "missing:@lemmaRef"
+      ],
+      [
+        "missing:6.2",
+        "missing:7.2",
+        "missing:@lemmaRef"
+      ]
+    ],
+    "medoid": [
+      1.8101255601760262,
+      1.8514333984478117,
+      1.8456672991777356,
+      1.1070889894419307
+    ],
+    "aggregate": 1,
+    "verify": 1,
+    "selection_seconds": 0.00012630317360162735,
+    "coverage": false
+  },
+  {
+    "id": "T09",
+    "candidates": [
+      "## 8.3 词法和结构歧义",
+      "## 8.3 词法和结构歧义",
+      "8.3 词法和结构歧义",
+      "8.3 词汇和结构歧义"
+    ],
+    "violations": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "medoid": [
+      3.3566433566433567,
+      3.3566433566433567,
+      3.272727272727273,
+      2.7132867132867133
+    ],
+    "aggregate": 0,
+    "verify": 0,
+    "selection_seconds": 5.508493632078171e-05,
+    "coverage": true
+  },
+  {
+    "id": "T10",
+    "candidates": [
+      "图8 — 局部用例说明辅助识别文字体系变体，提供转写、一般转写、语音转写和规范化信息",
+      "图8——辅助识别文字体系变体的进一步用例示例，提供转写、一般转写、语音转写和规范化的信息。",
+      "图8 — 展示辅助识别文字体系变体的进一步用例，提供转写、一般转写、语音转写和规范化的信息。",
+      "图8 — 涉及辅助识别文字体系变体的属性的进一步示例，提供了转写、一般转写、语音转写和规范化的信息"
+    ],
+    "violations": [
+      [
+        "term:transliteration"
+      ],
+      [
+        "term:transliteration"
+      ],
+      [
+        "term:transliteration"
+      ],
+      [
+        "term:transliteration"
+      ]
+    ],
+    "medoid": [
+      2.6453279424977536,
+      3.0923376623376626,
+      3.0842424242424245,
+      2.8305660377358492
+    ],
+    "aggregate": 1,
+    "verify": 1,
+    "selection_seconds": 0.00017075054347515106,
+    "coverage": false
+  },
+  {
+    "id": "T11",
+    "candidates": [
+      "ISO 12620及其他相关国际标准提供了对提供注释内容的语料库数据类别的标准化。",
+      "术语表：注释\n\n标准数据类别标准化，提供注释内容的定义，由ISO 12620和其他相关国际标准提供。",
+      "ISO 12620及其它相关国际标准提供语料分类标准化，该标准化提供标注内容。",
+      "ISO 12620及其相关国际标准所规定的语言数据类别标准化，为注释内容提供了标准。"
+    ],
+    "violations": [
+      [
+        "term:annotation",
+        "term:notation"
+      ],
+      [
+        "term:annotation",
+        "term:notation"
+      ],
+      [
+        "term:notation"
+      ],
+      [
+        "term:annotation",
+        "term:notation"
+      ]
+    ],
+    "medoid": [
+      2.3061002178649237,
+      2.135376756066411,
+      2.005275109393139,
+      2.1895212216311375
+    ],
+    "aggregate": 0,
+    "verify": 2,
+    "selection_seconds": 8.685141801834106e-05,
+    "coverage": false
+  },
+  {
+    "id": "T12",
+    "candidates": [
+      "\"loanword\"是外来词，指在翻译时仅借用意义，而将外来词的词形和发音直接译入目的语中的词。",
+      "术语表：{}\n英文：Definition: 在这种情况下，只有含义被借用，而词本身被翻译为被借用语言的字面意思。",
+      "定义：仅借用意义而将术语直译到接受语言中的外来词。",
+      "{}"
+    ],
+    "violations": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "medoid": [
+      1.1851510685335298,
+      1.0938832054560954,
+      1.1942090395480225,
+      1.0196078431372548
+    ],
+    "aggregate": 2,
+    "verify": 2,
+    "selection_seconds": 7.499661296606064e-05,
+    "coverage": false
+  },
+  {
+    "id": "T13",
+    "candidates": [
+      "如果<Def>元素不在词源语种或其他语种中，则应应用@xml:lang属性到相关的<DefRep>元素上。",
+      "如果<Def>元素的语言或语言不与本义的语言相同，则应在相关<DefRep>元素上应用@xml:lang属性。",
+      "如果<Def>元素不在词根所属的语言或语言中，应用@xml:lang属性到相关的<DefRep>元素。",
+      "如果<Def>元素不属于词源语或这些语言的其他语言，则@xml:lang属性应在相关<DefRep>元素中应用。"
+    ],
+    "violations": [
+      [
+        "missing:@xml:lang"
+      ],
+      [
+        "missing:@xml:lang"
+      ],
+      [
+        "missing:@xml:lang"
+      ],
+      [
+        "missing:@xml:lang"
+      ]
+    ],
+    "medoid": [
+      2.4779858299595143,
+      2.352303775459513,
+      2.4424169059791634,
+      2.2889921024249382
+    ],
+    "aggregate": 0,
+    "verify": 0,
+    "selection_seconds": 0.00013803225010633469,
+    "coverage": false
+  },
+  {
+    "id": "T14",
+    "candidates": [
+      "@notation=\"French\"，表示规范法语，常用于支持大量可能异域风格记法（例如，用于规范化、直译和转写形式）。",
+      "术语表：{\"notation\": \"记法\", \"canonical French\": \"规范法语\"}\n\n英文：The @notation=\"French\", denoting canonical French, is used in databases that support a large set of possibly idiosyncratic notations (e.g., for canonical, transliterated, and transcribed forms).",
+      "术语表：{\"notation\": \"记法\", \"canonical French\": \"规范法语\"}\n英文：The @notation=\"French\", denoting canonical French, is used in databases that support a large set of possibly idiosyncratic notations (e.g., for canonical, transliterated, and transcribed forms).",
+      "术语表：{\"notation\": \"记法\", \"canonical French\": \"规范法语\"}  \n英文：The @notation=\"French\", denoting canonical French, is used in databases that support a large set of possibly idiosyncratic notations (e.g. for canonical, transliterated and transcribed forms)."
+    ],
+    "violations": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "medoid": [
+      1.384175084175084,
+      3.0888111888111887,
+      3.0888111888111887,
+      3.0527065527065527
+    ],
+    "aggregate": 1,
+    "verify": 1,
+    "selection_seconds": 0.00011558458209037781,
+    "coverage": false
+  },
+  {
+    "id": "T15",
+    "candidates": [
+      "",
+      "句法描述是可选的，因此可以不依赖句法描述来描述形态和语义。LexicalEntry、SyntacticBehaviour和Sense实例构成一个三角形，代表形态、语法和语义。",
+      "句法描述是可选的，因此可以不用句法描述来描述形态学和语义。词典条目、句法行为和意义实例构成了一个三角形，代表形态学、句法和语义。",
+      "句法描述是可选的，因此可以不涉及句法描述来描述形态和语义。词典条目（LexicalEntry）、句法行为（SyntacticBehaviour）以及意义实例（Sense）构成了一个三角形，代表形态、语法和语义。"
+    ],
+    "violations": [
+      [
+        "term:syntactic",
+        "term:morphology",
+        "term:semantics",
+        "negation"
+      ],
+      [],
+      [],
+      []
+    ],
+    "medoid": [
+      0.0,
+      1.9679100664282063,
+      1.7526836894215736,
+      2.0469095453234645
+    ],
+    "aggregate": 3,
+    "verify": 3,
+    "selection_seconds": 9.781960397958755e-05,
+    "coverage": true
+  },
+  {
+    "id": "T16",
+    "candidates": [
+      "3注：在描述对话（3.5）行为时，“话轮单元”一词是有用的（3.6），但在本文件中并不是中心重要性，因为假设对话行为不与话轮单元对应。",
+      "注意：在（3.5）行为描述中，“话轮单元”一词是很有用的，但对本文件来说，由于对话行为（3.6）并不假设与话轮单元一一对应，因此它不是中心内容。",
+      "注意3：在描述对话（3.5）行为时，“话轮单元”一词很有用，但对本文件来说，由于对话行为（3.6）不假定对应于话轮单元，因此在本文件中不是中心重要性所在。",
+      "3号条目：术语“话轮单元”在描述对话（3.5）行为时是很有用的，但在本文件中，由于对话行为（3.6）并不被假设与话轮单元对应，因此其不具有中心重要性。"
+    ],
+    "violations": [
+      [],
+      [
+        "missing:3"
+      ],
+      [],
+      []
+    ],
+    "medoid": [
+      2.257871821664925,
+      2.263799283154122,
+      2.3107758620689656,
+      2.2470063538611926
+    ],
+    "aggregate": 2,
+    "verify": 2,
+    "selection_seconds": 0.00016009993851184845,
+    "coverage": true
+  }
+]

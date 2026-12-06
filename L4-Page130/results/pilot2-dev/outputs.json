@@ -1,0 +1,114 @@
+{
+  "T01": {
+    "direct": {
+      "text": "获授权的法律翻译人 法律翻译（3.3.24）由法院或政府部门授予授权（3.2.7）的法律翻译人",
+      "calls": [
+        0
+      ]
+    },
+    "decompose": {
+      "text": "术语表：{\"authorized\": \"获授权\"} 英文：authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+      "calls": [
+        4
+      ]
+    },
+    "aggregate": {
+      "text": "获授权的合法翻译人（3.3.24），由法院或政府部门授予授权（3.2.7）的合法翻译人。",
+      "selected": 0
+    },
+    "verify": {
+      "text": "获授权的合法翻译人（3.3.24），由法院或政府部门授予授权（3.2.7）的合法翻译人。",
+      "selected": 0
+    },
+    "missing": {
+      "text": "授权法律翻译人 法律翻译（3.3.24） 由法院或政府部门授予授权（3.2.7）的法律翻译人"
+    },
+    "retrieved": {
+      "text": "获授权的法律翻译人 法律翻译（3.3.24） 由法院或政府部门授予授权（3.2.7）的法律翻译人"
+    }
+  },
+  "T02": {
+    "direct": {
+      "text": "ISO和IEC在标准化领域维护术语数据库的地址如下：",
+      "calls": [
+        1
+      ]
+    },
+    "decompose": {
+      "text": "术语表：{}\n英文：ISO和IEC在标准化领域维护术语数据库，地址如下：",
+      "calls": [
+        5
+      ]
+    },
+    "aggregate": {
+      "text": "ISO 和 IEC 在标准制定过程中维护术语数据库的地址如下：",
+      "selected": 2
+    },
+    "verify": {
+      "text": "ISO 和 IEC 在标准制定过程中维护术语数据库的地址如下：",
+      "selected": 2
+    },
+    "missing": {
+      "text": "ISO和IEC在标准化过程中维护术语数据库，地址如下："
+    },
+    "retrieved": {
+      "text": "ISO和IEC在标准化过程中维护术语数据库，地址如下：\n术语表：{}"
+    }
+  },
+  "T03": {
+    "direct": {
+      "text": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。",
+      "calls": [
+        2
+      ]
+    },
+    "decompose": {
+      "text": "对于未注明日期的引用，应适用引用文件的最新版（包括任何修订）。",
+      "calls": [
+        6
+      ]
+    },
+    "aggregate": {
+      "text": "对于未标注日期的引用，应适用被引用文档的最新版（包括任何修订）。",
+      "selected": 3
+    },
+    "verify": {
+      "text": "对于未标注日期的引用，应适用被引用文档的最新版（包括任何修订）。",
+      "selected": 3
+    },
+    "missing": {
+      "text": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。"
+    },
+    "retrieved": {
+      "text": "对于未注明日期的引用，应适用被引用文件的最新版（包括任何修订）。"
+    }
+  },
+  "T04": {
+    "direct": {
+      "text": "NOTE 1 在本文件中，<usg> 元素稍后出现。",
+      "calls": [
+        3
+      ]
+    },
+    "decompose": {
+      "text": "术语表：{}\n\n英文：NOTE 1 The <usg> element is introduced later in this document.\n\n注：术语表：{}",
+      "calls": [
+        7
+      ]
+    },
+    "aggregate": {
+      "text": "注释1：本文件中将在稍后部分介绍元素<usg>。",
+      "selected": 2
+    },
+    "verify": {
+      "text": "注释1：本文件中将在稍后部分介绍元素<usg>。",
+      "selected": 2
+    },
+    "missing": {
+      "text": "NOTE 1 在本文件中，<usg> 元素稍后出现。"
+    },
+    "retrieved": {
+      "text": "在本文件中，稍后出现的是<usg>元素。"
+    }
+  }
+}

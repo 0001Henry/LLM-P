@@ -1,7 +1,7 @@
 # 大语言模型后训练：从人类偏好到可验证反馈
 
 《大语言模型与应用实践》L3 Part 2 第 226 页 · 研究报告\
-代码与材料：[LLM-P 项目仓库](https://github.com/0001Henry/LLM-P)；详细文件见本目录的 [运行说明](README.md) 与 [源码分析](SOURCE_ANALYSIS.md)。
+代码与材料：[LLM-P 项目仓库](https://github.com/0001Henry/LLM-P)；详细文件见本目录的 [运行说明](https://github.com/0001Henry/LLM-P/blob/main/L3-Part2-Page226/README.md) 与 [源码分析](https://github.com/0001Henry/LLM-P/blob/main/L3-Part2-Page226/SOURCE_ANALYSIS.md)。
 
 ### 摘要
 
@@ -15,7 +15,7 @@
 
 智能体把评价单位从“最后一句回答”扩展到“整段操作是否完成任务”。[DeepSeek-V3.2](https://arxiv.org/html/2512.02556)报告利用合成任务与可运行环境提供训练反馈。难点由“有没有正确文本”部分转移到“环境能否复现、终点能否验收、奖励是否漏掉关键过程”。数学题的二值判分不能直接搬到所有开放任务。
 
-![图 1  后训练演进：评价信号和任务范围的变化](timeline.svg)
+![图 1  后训练演进：评价信号和任务范围的变化](https://raw.githubusercontent.com/0001Henry/LLM-P/main/L3-Part2-Page226/timeline.svg)
 
 图 1 按报告首发年展示代表性路线，并非一代技术淘汰一代。
 
@@ -44,7 +44,7 @@
 
 主线为 ms-swift `v3.12.6`：数据行里的 `messages` 用于生成，`solution` 交给奖励插件。训练器每题采样四条回答，再把每条奖励减去组均值、除以组样本标准差加 0.0001，构造相对优势。随后按回答 token 的有效位置计算裁剪策略损失并反传。实验用 `beta=0`，不加入参考模型 KL 项；只更新 LoRA 参数。
 
-TRL `v0.24.0` 与 ms-swift 都把生成、打分与优势计算连接在训练器中；verl `v0.6.1` 把生成和 actor 更新通过 worker 分开，并按题目 ID 分组。公式相近不代表默认配置一致：奖励是否除以标准差、按答案还是按 token 归一、是否使用 KL，都要看实际配置。完整函数路径和固定 commit 见 [源码分析](SOURCE_ANALYSIS.md)；TRL 和 verl 仅作代码对照，不声称运行了它们。
+TRL `v0.24.0` 与 ms-swift 都把生成、打分与优势计算连接在训练器中；verl `v0.6.1` 把生成和 actor 更新通过 worker 分开，并按题目 ID 分组。公式相近不代表默认配置一致：奖励是否除以标准差、按答案还是按 token 归一、是否使用 KL，都要看实际配置。完整函数路径和固定 commit 见 [源码分析](https://github.com/0001Henry/LLM-P/blob/main/L3-Part2-Page226/SOURCE_ANALYSIS.md)；TRL 和 verl 仅作代码对照，不声称运行了它们。
 
 ### 单卡对照
 
@@ -76,7 +76,7 @@ GRPO 与继续 SFT 的正确率差为 -5.47 个百分点，95% 配对区间为 [
 
 GRPO 日志有 128 组、512 份回答，其中 52 组同时有正确和错误答案，为组内比较提供了非零信号。日志奖励均值 0.621 是训练时随机采样的结果，与上表的独立贪心测试不可直接比较。重算每组优势，与框架日志的最大绝对差为 `9.44e-09`。
 
-例如，第 1 步有一题的四个奖励为 `[0, 0, 0, 1]`，日志优势为 `[-0.4999, -0.4999, -0.4999, 1.4997]`。完整提示、回答与复算值见 [实测汇总](results/summary.json)。
+例如，第 1 步有一题的四个奖励为 `[0, 0, 0, 1]`，日志优势为 `[-0.4999, -0.4999, -0.4999, 1.4997]`。完整提示、回答与复算值见 [实测汇总](https://github.com/0001Henry/LLM-P/blob/main/L3-Part2-Page226/results/summary.json)。
 <!-- END RESULTS -->
 
 ## 5. GRPO 为什么没有提高正确率？

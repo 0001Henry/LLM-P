@@ -1,0 +1,1460 @@
+[
+  {
+    "id": "C01",
+    "split": "dev",
+    "scenario": 0,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C02",
+    "split": "dev",
+    "scenario": 1,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C03",
+    "split": "dev",
+    "scenario": 2,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C04",
+    "split": "dev",
+    "scenario": 3,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C05",
+    "split": "dev",
+    "scenario": 4,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C06",
+    "split": "dev",
+    "scenario": 5,
+    "request": {
+      "task": "借阅设备",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以借阅设备吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "借阅设备",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "借阅设备",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C07",
+    "split": "dev",
+    "scenario": 0,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C08",
+    "split": "dev",
+    "scenario": 1,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C09",
+    "split": "dev",
+    "scenario": 2,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C10",
+    "split": "dev",
+    "scenario": 3,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C11",
+    "split": "dev",
+    "scenario": 4,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C12",
+    "split": "dev",
+    "scenario": 5,
+    "request": {
+      "task": "预约讨论室",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以预约讨论室吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "预约讨论室",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "预约讨论室",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C13",
+    "split": "test",
+    "scenario": 0,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C14",
+    "split": "test",
+    "scenario": 1,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C15",
+    "split": "test",
+    "scenario": 2,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C16",
+    "split": "test",
+    "scenario": 3,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C17",
+    "split": "test",
+    "scenario": 4,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C18",
+    "split": "test",
+    "scenario": 5,
+    "request": {
+      "task": "补交实验",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以补交实验吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "补交实验",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "补交实验",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C19",
+    "split": "test",
+    "scenario": 0,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C20",
+    "split": "test",
+    "scenario": 1,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C21",
+    "split": "test",
+    "scenario": 2,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C22",
+    "split": "test",
+    "scenario": 3,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C23",
+    "split": "test",
+    "scenario": 4,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C24",
+    "split": "test",
+    "scenario": 5,
+    "request": {
+      "task": "申请免修",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以申请免修吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "申请免修",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "申请免修",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C25",
+    "split": "test",
+    "scenario": 0,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C26",
+    "split": "test",
+    "scenario": 1,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C27",
+    "split": "test",
+    "scenario": 2,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C28",
+    "split": "test",
+    "scenario": 3,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C29",
+    "split": "test",
+    "scenario": 4,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C30",
+    "split": "test",
+    "scenario": 5,
+    "request": {
+      "task": "更换选题",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以更换选题吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "更换选题",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "更换选题",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C31",
+    "split": "test",
+    "scenario": 0,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "允许"
+  },
+  {
+    "id": "C32",
+    "split": "test",
+    "scenario": 1,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已收件",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C33",
+    "split": "test",
+    "scenario": 2,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已拒绝",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "不允许"
+  },
+  {
+    "id": "C34",
+    "split": "test",
+    "scenario": 3,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        },
+        {
+          "id": "R2",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成安全测验"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C35",
+    "split": "test",
+    "scenario": 4,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生乙",
+          "term": "2026秋"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  },
+  {
+    "id": "C36",
+    "split": "test",
+    "scenario": 5,
+    "request": {
+      "task": "报销材料",
+      "applicant": "学生甲",
+      "term": "2026秋",
+      "question": "现在可以报销材料吗？",
+      "rules": [
+        {
+          "id": "R1",
+          "term": "2026秋",
+          "task": "报销材料",
+          "required": [
+            "已批准",
+            "已完成培训"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "F1",
+          "status": "已批准",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026春"
+        },
+        {
+          "id": "F2",
+          "status": "已完成培训",
+          "task": "报销材料",
+          "applicant": "学生甲",
+          "term": "2026秋"
+        }
+      ]
+    },
+    "gold": "信息不足"
+  }
+]

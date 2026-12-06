@@ -1,0 +1,245 @@
+[
+  {
+    "id": "T01",
+    "split": "dev",
+    "source_index": 0,
+    "source": "authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "reference": "获授权法律笔译员 authorized legal translator 获得法院或政府机构授权（3.2.7）的法律笔译员（3.3.24）。",
+    "checklist": [
+      "授权",
+      "法院",
+      "政府",
+      "法律.*(笔译|翻译)"
+    ],
+    "forbidden": [
+      "资质认证"
+    ],
+    "known_error": "法院或政府机构给予的是授权 定义使用 has been granted authorization，明确是已获授权。现译“资质认证”继续将授权关系误读为资格认证；与3.3.24已有资格条件的定义也没有形成应有区别。"
+  },
+  {
+    "id": "T02",
+    "split": "dev",
+    "source_index": 2,
+    "source": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "reference": "ISO 和 IEC 维护供标准化工作使用的术语数据库，可通过以下地址访问。",
+    "checklist": [
+      "维护",
+      "供|用于",
+      "标准化",
+      "数据库"
+    ],
+    "forbidden": [],
+    "known_error": "for use in standardization 修饰所维护数据库的用途；现译“维护术语数据库在标准中的使用”改变了宾语关系。"
+  },
+  {
+    "id": "T03",
+    "split": "dev",
+    "source_index": 4,
+    "source": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "reference": "凡不注日期的引用文件，其最新版本（包括所有修改单）适用。",
+    "checklist": [
+      "不.*(日期|注明)",
+      "最新",
+      "修改|修订"
+    ],
+    "forbidden": [],
+    "known_error": "S0063：标准文件语境中的amendments对应“修改单”；“修订件”易与标准修订后产生的新版本混淆。仅订正这一固定用语，不改动引用适用规则。"
+  },
+  {
+    "id": "T04",
+    "split": "dev",
+    "source_index": 27,
+    "source": "NOTE 1 The <usg> element is introduced later in this document.",
+    "reference": "注1：<usg> 元素将在本文件后文中介绍。",
+    "checklist": [
+      "<usg>",
+      "后文|后面|稍后|随后"
+    ],
+    "forbidden": [],
+    "known_error": "英文注1明确介绍 <usg>；中文遗漏元素名称，成为无指称的“元素”。"
+  },
+  {
+    "id": "T05",
+    "split": "test",
+    "source_index": 6,
+    "source": "A sequence of non-contiguous tokens can also be associated with a single word-form, for instance to handle cases where some material is inserted inside the components of a word-form, as shown in Figure 17.",
+    "reference": "不连续的词元序列也可与单个词形关联，例如处理词形各组成部分之间插入其他语言成分的情形，如图17所示。",
+    "checklist": [
+      "不连续|非连续",
+      "词元|标记|令牌",
+      "单个|一个",
+      "插入"
+    ],
+    "forbidden": [],
+    "known_error": "“材料插入词形”是material的机械直译。用“语言成分”或“内容”才能清楚表达该句；不改变插入位置。"
+  },
+  {
+    "id": "T06",
+    "split": "test",
+    "source_index": 9,
+    "source": "provides a pointer to a definition of, and/or general information about: a) an information container (element or attribute) or b) a value of an information container (element content or attribute value), by referencing an external taxonomy or ontology.",
+    "reference": "通过引用外部分类体系或本体，提供指向以下对象的定义和/或一般信息的指针：a) 信息容器（元素或属性）；或b) 信息容器的值（元素内容或属性值）。",
+    "checklist": [
+      "容器",
+      "或",
+      "值",
+      "分类|分类体系",
+      "本体"
+    ],
+    "forbidden": [],
+    "known_error": "S0356：原文a)与b)之间明确用or，说明datcat可承担两种角色之一。原译分号列举时丢失“或”，不能明确表达备选关系。只补回连接词，不改表格结构、属性名及数据类型。"
+  },
+  {
+    "id": "T07",
+    "split": "test",
+    "source_index": 10,
+    "source": "Figure 25 — Sequence of tokens corresponding to a single word-form (a date) without a dictionary representation",
+    "reference": "图25——与单个词形（日期）对应的词元序列，该词形在辞典中没有对应表示",
+    "checklist": [
+      "词形.*(没有|无|不具).*表示|(?:没有|无).*表示.*词形",
+      "日期",
+      "序列"
+    ],
+    "forbidden": [],
+    "known_error": "S0250：without a dictionary representation限定单个词形。原译把“在辞典中没有表示”挂接到“词元序列”，改变了缺少辞典表示的对象。明确回指词形。"
+  },
+  {
+    "id": "T08",
+    "split": "test",
+    "source_index": 11,
+    "source": "A word-form can be associated with a lexical entry in a lexicon using the @lemmaRef attribute (see 6.2). It can also be characterized by part-of-speech information that expresses morphological and grammatical properties as a feature structure (see 7.2).",
+    "reference": "词形可以用`@lemmaRef`关联到词库中的词条（见6.2），也可以用词性信息加以描述；这些信息以特征结构的形式表达形态和语法性质（见7.2）。",
+    "checklist": [
+      "@lemmaRef",
+      "词条|词汇条目",
+      "词性",
+      "形态",
+      "语法",
+      "特征结构"
+    ],
+    "forbidden": [],
+    "known_error": "S0192：原文是“词性信息”以特征结构表达形态和语法性质。现译把词性、形态性质和语法性质并列，改变了信息与其表达方式的关系。"
+  },
+  {
+    "id": "T09",
+    "split": "test",
+    "source_index": 12,
+    "source": "## 8.3 Lexical and structural ambiguities",
+    "reference": "8.3 词汇歧义与结构歧义",
+    "checklist": [
+      "词汇",
+      "结构",
+      "歧义"
+    ],
+    "forbidden": [],
+    "known_error": "“词形内容歧义”重复了8.2的题名，未表达原题“词汇及结构”。这里只修改标题的译义，不检查编号和目录。"
+  },
+  {
+    "id": "T10",
+    "split": "test",
+    "source_index": 15,
+    "source": "Figure 8 — Further usage examples of attributes assisting in the identification of script variants, providing information on transliteration, general transcription, phonetic transcription and normalization",
+    "reference": "图8——属性的其他使用示例：辅助识别文字体系变体，并提供字符转写、一般转写、语音转写和规范化信息。",
+    "checklist": [
+      "文字|书写",
+      "变体",
+      "字符转写|转字",
+      "一般转写",
+      "语音转写",
+      "规范化"
+    ],
+    "forbidden": [],
+    "known_error": "第一项仅写“转写”，再次与“一般转写”失去区别；题名也可重排为先列功能再说示例。原序列和功能均保留。"
+  },
+  {
+    "id": "T11",
+    "split": "test",
+    "source_index": 16,
+    "source": "NOTE Standardization of linguistic data categories that provide annotation content is provided by ISO 12620 and other related International Standards.",
+    "reference": "注：构成标注内容的语言数据类别的标准化，由ISO 12620及其他相关国际标准规定。",
+    "checklist": [
+      "语言",
+      "数据类别",
+      "标注内容",
+      "ISO",
+      "相关"
+    ],
+    "forbidden": [],
+    "known_error": "原文that provide annotation content限定数据类别；“为标注内容提供类别的语言数据类别”重复并改变该关系。"
+  },
+  {
+    "id": "T12",
+    "split": "test",
+    "source_index": 23,
+    "source": "Definition: A loanword in which only the meaning is borrowed with the term being literally translated into the borrowing language.",
+    "reference": "定义：一种只借入意义、通过将原词语直译成借入语而形成的借词。",
+    "checklist": [
+      "只.*(意义|含义)",
+      "直译",
+      "借入语|借用语|借入语言"
+    ],
+    "forbidden": [],
+    "known_error": "【S0118】主宾关系缺失且指称不清。“由逐字译成本语言而来”未交代被翻译的对象，结构也不完整；borrowing language是实施借入的语言，不应笼统称“本语言”。改为将原词语直译成借入语，保留“只借入意义”和借词这一上位概念。"
+  },
+  {
+    "id": "T13",
+    "split": "test",
+    "source_index": 29,
+    "source": "If the <Def> element is in a language or languages other than that of the etymon, the @xml:lang attribute shall be applied to the relevant <DefRep> element.",
+    "reference": "如果`<Def>`元素中的内容采用一种或多种不同于源词语言的语言，就应在相关的`<DefRep>`元素上应用`@xml:lang`属性。",
+    "checklist": [
+      "如果|若|当",
+      "源词|词源",
+      "@xml:lang",
+      "<DefRep>",
+      "应|须|必须"
+    ],
+    "forbidden": [],
+    "known_error": "[S0265] 限定范围改变：other than that of the etymon同时限定a language和languages。原译拆成“语言不同”或“多种不同语言”两个独立条件，使后者丢失与源词语言相比较的限定。改为“一种或多种不同于源词语言的语言”。"
+  },
+  {
+    "id": "T14",
+    "split": "test",
+    "source_index": 31,
+    "source": "The @notation=\"French\", denoting canonical French, is used in databases that support a large set of possibly idiosyncratic notations (e.g. for canonical, transliterated and transcribed forms).",
+    "reference": "`@notation=\"French\"`表示规范法语；这种写法用于支持大量可能具有独特约定的记法的数据库，例如用于规范形式、转字形式和转写形式的记法。",
+    "checklist": [
+      "规范法语|标准法语",
+      "数据库",
+      "记法|表示法|标记法",
+      "转字|转写"
+    ],
+    "forbidden": [],
+    "known_error": "[S0142] 遗漏关系词：括注中的for说明所举的是用于这些形式的记法，而非将这些形式本身列为记法。补回“用于……的记法”，明确示例的层级和所属对象。"
+  },
+  {
+    "id": "T15",
+    "split": "test",
+    "source_index": 33,
+    "source": "Syntactic description is optional, so it is possible to describe morphology and semantics without any syntactic description. LexicalEntry, SyntacticBehaviour and Sense instances form a triangle representing morphology, syntax and semantics.",
+    "reference": "句法描述是可选的，因此也可在不提供任何句法描述的情况下描述形态和语义。词条、句法行为和意义这三类实例形成一个三角关系，表征形态、句法和语义。",
+    "checklist": [
+      "可选",
+      "不.*句法描述|无需.*句法|没有.*句法",
+      "形态",
+      "语义",
+      "三角"
+    ],
+    "forbidden": [],
+    "known_error": "此处 morphology 和 semantics 是词汇描述的形态、语义方面，不能译成研究它们的学科“形态学”“语义学”。instances 共同修饰三个类名；中文应避免只有“意义”后接“实例”的读法。三角形是关系性表述，未要求额外审查图。"
+  },
+  {
+    "id": "T16",
+    "split": "test",
+    "source_index": 49,
+    "source": "Note 3 to entry: The term ‘turn unit’ is useful in the description of dialogue (3.5) behaviour, but is not of central importance in this document, since dialogue acts (3.6) are not assumed to correspond to turn units.",
+    "reference": "注3：术语“话轮单元”虽有助于描述对话（3.5）的各种行为，但在本文件中并不非常重要，因为并未假定对话行为（3.6）与话轮单元相对应。",
+    "checklist": [
+      "并未假定|不假定|未.*假设|不被假定|不认为|不被认为",
+      "话轮单元",
+      "对话行为"
+    ],
+    "forbidden": [],
+    "known_error": "not assumed是建模时不作对应假设，不等于断言从不对应。"
+  }
+]

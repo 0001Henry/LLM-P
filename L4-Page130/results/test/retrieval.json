@@ -1,0 +1,154 @@
+[
+  {
+    "id": "T05",
+    "query": "A sequence of non-contiguous tokens can also be associated with a single word-form, for instance to handle cases where some material is inserted inside the components of a word-form, as shown in Figure 17.",
+    "returned": {
+      "word-form": "词形",
+      "token": "词元"
+    },
+    "expected": {
+      "word-form": "词形",
+      "token": "词元"
+    },
+    "seconds": 0.00025919079780578613,
+    "matched_all": true
+  },
+  {
+    "id": "T06",
+    "query": "provides a pointer to a definition of, and/or general information about: a) an information container (element or attribute) or b) a value of an information container (element content or attribute value), by referencing an external taxonomy or ontology.",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.0002166489139199257,
+    "matched_all": true
+  },
+  {
+    "id": "T07",
+    "query": "Figure 25 — Sequence of tokens corresponding to a single word-form (a date) without a dictionary representation",
+    "returned": {
+      "word-form": "词形",
+      "token": "词元"
+    },
+    "expected": {
+      "word-form": "词形",
+      "token": "词元"
+    },
+    "seconds": 0.00015497300773859024,
+    "matched_all": true
+  },
+  {
+    "id": "T08",
+    "query": "A word-form can be associated with a lexical entry in a lexicon using the @lemmaRef attribute (see 6.2). It can also be characterized by part-of-speech information that expresses morphological and grammatical properties as a feature structure (see 7.2).",
+    "returned": {
+      "word-form": "词形",
+      "lexical entry": "词条",
+      "lexicon": "词库"
+    },
+    "expected": {
+      "word-form": "词形",
+      "lexical entry": "词条",
+      "lexicon": "词库"
+    },
+    "seconds": 0.00020045414566993713,
+    "matched_all": true
+  },
+  {
+    "id": "T09",
+    "query": "## 8.3 Lexical and structural ambiguities",
+    "returned": {},
+    "expected": {},
+    "seconds": 9.538698941469193e-05,
+    "matched_all": true
+  },
+  {
+    "id": "T10",
+    "query": "Figure 8 — Further usage examples of attributes assisting in the identification of script variants, providing information on transliteration, general transcription, phonetic transcription and normalization",
+    "returned": {
+      "transliteration": "字符转写",
+      "general transcription": "一般转写",
+      "phonetic transcription": "语音转写",
+      "normalization": "规范化",
+      "script variants": "文字体系变体"
+    },
+    "expected": {
+      "transliteration": "字符转写",
+      "general transcription": "一般转写",
+      "phonetic transcription": "语音转写",
+      "normalization": "规范化",
+      "script variants": "文字体系变体"
+    },
+    "seconds": 0.00018652155995368958,
+    "matched_all": true
+  },
+  {
+    "id": "T11",
+    "query": "NOTE Standardization of linguistic data categories that provide annotation content is provided by ISO 12620 and other related International Standards.",
+    "returned": {
+      "annotation": "标注"
+    },
+    "expected": {
+      "annotation": "标注"
+    },
+    "seconds": 0.00015428662300109863,
+    "matched_all": true
+  },
+  {
+    "id": "T12",
+    "query": "Definition: A loanword in which only the meaning is borrowed with the term being literally translated into the borrowing language.",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.00014254171401262283,
+    "matched_all": true
+  },
+  {
+    "id": "T13",
+    "query": "If the <Def> element is in a language or languages other than that of the etymon, the @xml:lang attribute shall be applied to the relevant <DefRep> element.",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.000163898803293705,
+    "matched_all": true
+  },
+  {
+    "id": "T14",
+    "query": "The @notation=\"French\", denoting canonical French, is used in databases that support a large set of possibly idiosyncratic notations (e.g. for canonical, transliterated and transcribed forms).",
+    "returned": {
+      "notation": "记法",
+      "canonical French": "规范法语"
+    },
+    "expected": {
+      "notation": "记法",
+      "canonical French": "规范法语"
+    },
+    "seconds": 0.0001724734902381897,
+    "matched_all": true
+  },
+  {
+    "id": "T15",
+    "query": "Syntactic description is optional, so it is possible to describe morphology and semantics without any syntactic description. LexicalEntry, SyntacticBehaviour and Sense instances form a triangle representing morphology, syntax and semantics.",
+    "returned": {
+      "syntactic": "句法",
+      "morphology": "形态",
+      "semantics": "语义"
+    },
+    "expected": {
+      "syntactic": "句法",
+      "morphology": "形态",
+      "semantics": "语义"
+    },
+    "seconds": 0.0001842072233557701,
+    "matched_all": true
+  },
+  {
+    "id": "T16",
+    "query": "Note 3 to entry: The term ‘turn unit’ is useful in the description of dialogue (3.5) behaviour, but is not of central importance in this document, since dialogue acts (3.6) are not assumed to correspond to turn units.",
+    "returned": {
+      "turn unit": "话轮单元",
+      "dialogue act": "对话行为"
+    },
+    "expected": {
+      "turn unit": "话轮单元",
+      "dialogue act": "对话行为"
+    },
+    "seconds": 0.0002060951665043831,
+    "matched_all": true
+  }
+]

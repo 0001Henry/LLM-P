@@ -2,7 +2,7 @@
 
 《大语言模型与应用实践》L3 Part 1 第 15 页 · 思考题
 
-[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page15) · [本地对照代码](policy.py)
+[GitHub 作业目录](https://github.com/0001Henry/LLM-P/tree/main/L3-Part1-Page15) · [对照代码](https://github.com/0001Henry/LLM-P/blob/main/L3-Part1-Page15/policy.py)
 
 ## 摘要
 

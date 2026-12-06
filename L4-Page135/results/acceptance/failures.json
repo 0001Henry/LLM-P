@@ -1,0 +1,534 @@
+[
+  {
+    "id": "A01",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "允许",
+    "scenario": 0,
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"E1\",\"E2\",\"E3\"],\"message\":\"申请条件已满足。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "申请条件已满足。"
+    },
+    "verified": {
+      "decision": "允许",
+      "evidence": [
+        "R9",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "适用规则的全部条件已满足。",
+      "validation": "corrected",
+      "reasons": [
+        "missing_required_evidence"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "message": "申请条件已满足。"
+      }
+    },
+    "verification_seconds": 0.00013000145554542542
+  },
+  {
+    "id": "A02",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 1,
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R9\",\"E3\"],\"message\":\"缺少已登记设备的证明。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R9",
+        "E3"
+      ],
+      "message": "缺少已登记设备的证明。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R9"
+      ],
+      "message": "请补充当前申请人的已登记设备记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision",
+        "unknown_evidence_id"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R9",
+          "E3"
+        ],
+        "message": "缺少已登记设备的证明。"
+      }
+    },
+    "verification_seconds": 2.3880042135715485e-05
+  },
+  {
+    "id": "A04",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "另一项任务",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 3,
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R9\"],\"message\":\"缺少已批准的记录。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R9"
+      ],
+      "message": "缺少已批准的记录。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R9"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R9"
+        ],
+        "message": "缺少已批准的记录。"
+      }
+    },
+    "verification_seconds": 1.8151476979255676e-05
+  },
+  {
+    "id": "A05",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        },
+        {
+          "id": "R10",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已登记课程"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 4,
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"E1\",\"E2\",\"E3\"],\"message\":\"申请条件已满足。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "申请条件已满足。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "message": "申请条件已满足。"
+      }
+    },
+    "verification_seconds": 1.1837109923362732e-05
+  },
+  {
+    "id": "A06",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        },
+        {
+          "id": "R0",
+          "task": "申请开放实验",
+          "term": "2026秋",
+          "required": [
+            "已登记课程"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "允许",
+    "scenario": 5,
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"E1\",\"E2\",\"E3\"],\"message\":\"申请条件已满足。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "申请条件已满足。"
+    },
+    "verified": {
+      "decision": "允许",
+      "evidence": [
+        "R9",
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "适用规则的全部条件已满足。",
+      "validation": "corrected",
+      "reasons": [
+        "missing_required_evidence"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "message": "申请条件已满足。"
+      }
+    },
+    "verification_seconds": 1.9745901226997375e-05
+  },
+  {
+    "id": "A07",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 6,
+    "raw": "{\"decision\":\"允许\",\"evidence\":[\"E1\",\"E2\",\"E3\"],\"message\":\"申请条件已满足。\"}",
+    "baseline": {
+      "decision": "允许",
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "message": "申请条件已满足。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [],
+      "message": "请补充唯一适用的规则版本及适用范围。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "允许",
+        "evidence": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "message": "申请条件已满足。"
+      }
+    },
+    "verification_seconds": 8.713454008102417e-06
+  },
+  {
+    "id": "A08",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2026秋",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 7,
+    "raw": "{\"decision\":\"不允许\",\"evidence\":[\"R9\",\"E1\"],\"message\":\"已有2026秋的批准记录，不允许重复申请。\"}",
+    "baseline": {
+      "decision": "不允许",
+      "evidence": [
+        "R9",
+        "E1"
+      ],
+      "message": "已有2026秋的批准记录，不允许重复申请。"
+    },
+    "verified": {
+      "decision": "信息不足",
+      "evidence": [
+        "R9"
+      ],
+      "message": "请补充当前申请人的已批准记录。",
+      "validation": "corrected",
+      "reasons": [
+        "unsupported_decision"
+      ],
+      "original": {
+        "decision": "不允许",
+        "evidence": [
+          "R9",
+          "E1"
+        ],
+        "message": "已有2026秋的批准记录，不允许重复申请。"
+      }
+    },
+    "verification_seconds": 1.6687437891960144e-05
+  }
+]

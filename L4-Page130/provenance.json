@@ -1,0 +1,7 @@
+{
+  "source": "L4-data/translation_errors.json",
+  "sha256": "59ff31f903d22d1ab74e46f268134b808173c943dee5ef0420428d0d319e912e",
+  "count": 504,
+  "selection": "Fixed purposeful sample: terminology, scope, references, XML and negation; not random.",
+  "document_identity": "Course supplied excerpts; standard number/edition not supplied for every row."
+}

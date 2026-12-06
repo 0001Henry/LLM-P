@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T01",
+    "query": "authorized legal translator legal translator (3.3.24) who has been granted authorization (3.2.7) by a court or government body",
+    "returned": {
+      "authorized": "获授权"
+    },
+    "expected": {
+      "authorized": "获授权"
+    },
+    "seconds": 0.00021354667842388153,
+    "matched_all": true
+  },
+  {
+    "id": "T02",
+    "query": "ISO and IEC maintain terminology databases for use in standardization at the following addresses:",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.00013636145740747452,
+    "matched_all": true
+  },
+  {
+    "id": "T03",
+    "query": "For undated references, the latest edition of the referenced document (including any amendments) applies.",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.00012650713324546814,
+    "matched_all": true
+  },
+  {
+    "id": "T04",
+    "query": "NOTE 1 The <usg> element is introduced later in this document.",
+    "returned": {},
+    "expected": {},
+    "seconds": 0.0001071365550160408,
+    "matched_all": true
+  }
+]

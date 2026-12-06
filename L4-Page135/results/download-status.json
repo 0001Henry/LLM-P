@@ -1,0 +1,17 @@
+{
+  "repository": "Qwen/Qwen2.5-7B-Instruct",
+  "first_download": {
+    "status": "partial_failure",
+    "failed_file": "merges.txt",
+    "retries": 5,
+    "error_type": "ConnectionError",
+    "weights_complete": true,
+    "fast_tokenizer_json_available": true
+  },
+  "recovery": {
+    "operation": "Repeat snapshot_download; reuse completed files",
+    "status": "success"
+  },
+  "download_wall_seconds": null,
+  "note": "Download elapsed time was not instrumented. Inference successfully used tokenizer.json; download recovery is separate from inference."
+}

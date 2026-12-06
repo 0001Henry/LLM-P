@@ -1,0 +1,8 @@
+{
+  "method": "deterministic re-verification, no new model calls",
+  "generation_runner_sha256": "6b0ae31b7b71feda42a6176b7833f35a29cfb8af901712718a54575a8ef888ca",
+  "verifier_sha256": "1d2d267b53158963a6e098c812b7c3e3c1347b52996b1e41c3d3148bf0d59d14",
+  "protocol_sha256": "b348470decb6310e49f160fe49f164ff9c5a8fd2ddfa7587f0f8dc5323dd262b",
+  "calls_sha256": "6056f24eb3a8ea84dcb9add47a28abf3228705d4b9557bc86a4a040c70416be4",
+  "verification_seconds": 8.379202336072922e-05
+}

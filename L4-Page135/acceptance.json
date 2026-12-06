@@ -1,0 +1,368 @@
+[
+  {
+    "id": "A01",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "允许",
+    "scenario": 0
+  },
+  {
+    "id": "A02",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 1
+  },
+  {
+    "id": "A03",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已拒绝"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "不允许",
+    "scenario": 2
+  },
+  {
+    "id": "A04",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "另一项任务",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 3
+  },
+  {
+    "id": "A05",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        },
+        {
+          "id": "R10",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已登记课程"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 4
+  },
+  {
+    "id": "A06",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        },
+        {
+          "id": "R0",
+          "task": "申请开放实验",
+          "term": "2026秋",
+          "required": [
+            "已登记课程"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "允许",
+    "scenario": 5
+  },
+  {
+    "id": "A07",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 6
+  },
+  {
+    "id": "A08",
+    "request": {
+      "task": "申请开放实验",
+      "applicant": "学生丁",
+      "term": "2027春",
+      "question": "申请条件满足了吗？",
+      "rules": [
+        {
+          "id": "R9",
+          "task": "申请开放实验",
+          "term": "2027春",
+          "required": [
+            "已批准",
+            "已完成安全测验",
+            "已登记设备"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "id": "E1",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2026秋",
+          "status": "已批准"
+        },
+        {
+          "id": "E2",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已完成安全测验"
+        },
+        {
+          "id": "E3",
+          "task": "申请开放实验",
+          "applicant": "学生丁",
+          "term": "2027春",
+          "status": "已登记设备"
+        }
+      ]
+    },
+    "gold": "信息不足",
+    "scenario": 7
+  }
+]

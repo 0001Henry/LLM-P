@@ -1,0 +1,19 @@
+{
+  "decision": "信息不足",
+  "evidence": [
+    "R1"
+  ],
+  "message": "请补充当前申请人的已批准记录。",
+  "validation": "corrected",
+  "reasons": [
+    "unsupported_decision"
+  ],
+  "original": {
+    "decision": "不允许",
+    "evidence": [
+      "R1",
+      "F1"
+    ],
+    "message": "缺少已批准记录。"
+  }
+}

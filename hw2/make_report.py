@@ -166,7 +166,7 @@ Word2Vec 使用 Skip-gram 和负采样学习词级共现表示。FastText 在此
 
 {result_table}
 
-![各方法随类别数量变化的测试 Macro-F1](results/figures/classification.png)
+![各方法随类别数量变化的测试 Macro-F1](https://raw.githubusercontent.com/0001Henry/LLM-P/main/hw2/results/figures/classification.png)
 
 在六分类中，所有方法里验证 Macro-F1 最高的是 **{best_dev['method']}**，其测试 Macro-F1 为 **{best_dev['test']['macro_f1']:.4f}**。FastText-2-4 和 FastText-3-6 的六分类测试 Macro-F1 分别为 **{ft24['test']['macro_f1']:.4f}** 和 **{ft36['test']['macro_f1']:.4f}**。这是单次固定划分的实测比较，未进行多种随机种子下的显著性检验，不能仅据小幅分差判定某个配置普遍更好。
 
@@ -176,7 +176,7 @@ TF-IDF 在本次六分类中更好，可能是因为它保留了与版面有关�
 
 {class_table}
 
-![六分类混淆矩阵](results/figures/confusion.png)
+![六分类混淆矩阵](https://raw.githubusercontent.com/0001Henry/LLM-P/main/hw2/results/figures/confusion.png)
 
 矩阵行为真实版面，列为预测版面。表中各版面的召回率差异较大，说明模型对不同版面的识别并不均衡。不同版面之间的内容重叠可能增加分类难度，但仅凭混淆矩阵还无法确定具体误判原因。以下列出部分误判文章，便于回查原文：
 

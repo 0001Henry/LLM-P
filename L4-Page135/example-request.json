@@ -1,0 +1,13 @@
+{
+  "task": "预约讨论室",
+  "applicant": "学生丙",
+  "term": "2026秋",
+  "question": "现在可以预约讨论室吗？",
+  "rules": [
+    {"id": "R1", "term": "2026秋", "task": "预约讨论室", "required": ["已批准", "已完成培训"]}
+  ],
+  "facts": [
+    {"id": "F1", "term": "2026秋", "task": "预约讨论室", "applicant": "学生丙", "status": "已收件"},
+    {"id": "F2", "term": "2026秋", "task": "预约讨论室", "applicant": "学生丙", "status": "已完成培训"}
+  ]
+}
